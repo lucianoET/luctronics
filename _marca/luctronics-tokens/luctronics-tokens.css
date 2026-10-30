@@ -1,0 +1,170 @@
+/* ══════════════════════════════════════════════════════════════════
+   luctronics-tokens.css — v0.1 · GERADO por gen_tokens.py (não edite à mão)
+   Tema escuro é o padrão (:root); [data-theme="claro"] redefine as cores.
+   Mesma convenção de shared/tema.js (localStorage 'pmoc-tema').
+   Cor = GRUPO. Ícone = MÓDULO. Status nunca só por cor (sempre texto junto).
+   ══════════════════════════════════════════════════════════════════ */
+
+:root {
+  --lx-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --lx-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --lx-t-display: 800 56px/60px var(--lx-font-sans); --lx-t-display-ls: -0.03em;
+  --lx-t-h1: 700 36px/44px var(--lx-font-sans); --lx-t-h1-ls: -0.02em;
+  --lx-t-h2: 700 24px/32px var(--lx-font-sans); --lx-t-h2-ls: -0.01em;
+  --lx-t-h3: 600 18px/26px var(--lx-font-sans); --lx-t-h3-ls: 0;
+  --lx-t-corpo: 400 16px/24px var(--lx-font-sans); --lx-t-corpo-ls: 0;
+  --lx-t-pequeno: 400 14px/20px var(--lx-font-sans); --lx-t-pequeno-ls: 0;
+  --lx-t-rotulo: 600 12px/16px var(--lx-font-sans); --lx-t-rotulo-ls: 0.08em;
+  --lx-t-mono: 500 14px/20px var(--lx-font-mono); --lx-t-mono-ls: 0;
+  --lx-s-1: 4px;
+  --lx-s-2: 8px;
+  --lx-s-3: 12px;
+  --lx-s-4: 16px;
+  --lx-s-5: 20px;
+  --lx-s-6: 24px;
+  --lx-s-8: 32px;
+  --lx-s-10: 40px;
+  --lx-s-12: 48px;
+  --lx-s-16: 64px;
+  --lx-r-sm: 8px;
+  --lx-r-md: 12px;
+  --lx-r-lg: 16px;
+  --lx-r-xl: 20px;
+  --lx-r-tile: 25%;
+  --lx-r-pill: 999px;
+  --lx-sh-1: 0 1px 2px rgba(10,15,30,.08);
+  --lx-sh-2: 0 4px 16px rgba(10,15,30,.10);
+  --lx-sh-3: 0 12px 32px rgba(10,15,30,.16);
+  --lx-toque: 44px;
+  --lx-icone-traco: 1.75;
+  --accent: var(--lx-brand); /* cada app sobrescreve com o grupo: --accent: var(--g-manutencao) */
+  --lx-bg: #0A0F1E;
+  --lx-surface: #121A33;
+  --lx-surface-2: #1A2240;
+  --lx-border: #2A3458;
+  --lx-text: #F4F6FB;
+  --lx-text-2: #C5CCE0;
+  --lx-text-3: #8A95B0;
+  --lx-brand: #7EB5FF;
+  --lx-brand-hover: #A9CDFF;
+  --lx-on-brand: #0A0F1E;
+  --lx-focus: #7EB5FF;
+  --lx-ok: #00C48C;
+  --lx-warn: #F5A524;
+  --lx-crit: #FF6B5E;
+  --lx-info: #7EB5FF;
+  --lx-off: #8A95B0;
+  --lx-on-accent: #0A0F1E;
+  --g-core: #AAB6D8;
+  --g-core-tile: #33407A;
+  --g-manutencao: #FB923C;
+  --g-manutencao-tile: #C2410C;
+  --g-calibracao: #A78BFA;
+  --g-calibracao-tile: #6D28D9;
+  --g-bms: #2BC4DC;
+  --g-bms-tile: #0E7490;
+  --g-seguranca: #FB7185;
+  --g-seguranca-tile: #9F1239;
+  --g-iot: #7EB5FF;
+  --g-iot-tile: #0057FF;
+  /* ── compatibilidade com shared/pmoc.css (nomes antigos → tokens novos) ── */
+  --bg: var(--lx-bg); --surface: var(--lx-surface); --surface2: var(--lx-surface-2); --border: var(--lx-border);
+  --text: var(--lx-text); --text2: var(--lx-text-2); --text3: var(--lx-text-3);
+  --green: var(--lx-ok); --yellow: var(--lx-warn); --red: var(--lx-crit); --blue: var(--lx-info);
+  --orange: var(--g-manutencao);
+  --accent-texto: var(--accent);
+  --on-accent: var(--lx-on-accent);
+  --ff: var(--lx-font-sans);
+  color-scheme: dark;
+}
+
+[data-theme="claro"] {
+  --lx-bg: #F4F6FB;
+  --lx-surface: #FFFFFF;
+  --lx-surface-2: #EEF3FF;
+  --lx-border: #DDE3F0;
+  --lx-text: #0A0F1E;
+  --lx-text-2: #4A5578;
+  --lx-text-3: #5B6478;
+  --lx-brand: #0057FF;
+  --lx-brand-hover: #0046CC;
+  --lx-on-brand: #FFFFFF;
+  --lx-focus: #0057FF;
+  --lx-ok: #00805C;
+  --lx-warn: #9A5B00;
+  --lx-crit: #C8231B;
+  --lx-info: #0046CC;
+  --lx-off: #5B6478;
+  --lx-on-accent: #FFFFFF;
+  --g-core: #1A2240;
+  --g-core-tile: #1A2240;
+  --g-manutencao: #C2410C;
+  --g-manutencao-tile: #C2410C;
+  --g-calibracao: #6D28D9;
+  --g-calibracao-tile: #6D28D9;
+  --g-bms: #0E7490;
+  --g-bms-tile: #0E7490;
+  --g-seguranca: #9F1239;
+  --g-seguranca-tile: #9F1239;
+  --g-iot: #0057FF;
+  --g-iot-tile: #0057FF;
+  color-scheme: light;
+}
+
+/* Sem JS: segue o sistema */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+  --lx-bg: #F4F6FB;
+  --lx-surface: #FFFFFF;
+  --lx-surface-2: #EEF3FF;
+  --lx-border: #DDE3F0;
+  --lx-text: #0A0F1E;
+  --lx-text-2: #4A5578;
+  --lx-text-3: #5B6478;
+  --lx-brand: #0057FF;
+  --lx-brand-hover: #0046CC;
+  --lx-on-brand: #FFFFFF;
+  --lx-focus: #0057FF;
+  --lx-ok: #00805C;
+  --lx-warn: #9A5B00;
+  --lx-crit: #C8231B;
+  --lx-info: #0046CC;
+  --lx-off: #5B6478;
+  --lx-on-accent: #FFFFFF;
+  --g-core: #1A2240;
+  --g-core-tile: #1A2240;
+  --g-manutencao: #C2410C;
+  --g-manutencao-tile: #C2410C;
+  --g-calibracao: #6D28D9;
+  --g-calibracao-tile: #6D28D9;
+  --g-bms: #0E7490;
+  --g-bms-tile: #0E7490;
+  --g-seguranca: #9F1239;
+  --g-seguranca-tile: #9F1239;
+  --g-iot: #0057FF;
+  --g-iot-tile: #0057FF;
+    color-scheme: light;
+  }
+}
+
+/* Grupo por atributo: <section data-grupo="bms"> muda o --accent do trecho */
+[data-grupo="core"] { --accent: var(--g-core); --tile: var(--g-core-tile); }
+[data-grupo="manutencao"] { --accent: var(--g-manutencao); --tile: var(--g-manutencao-tile); }
+[data-grupo="calibracao"] { --accent: var(--g-calibracao); --tile: var(--g-calibracao-tile); }
+[data-grupo="bms"] { --accent: var(--g-bms); --tile: var(--g-bms-tile); }
+[data-grupo="seguranca"] { --accent: var(--g-seguranca); --tile: var(--g-seguranca-tile); }
+[data-grupo="iot"] { --accent: var(--g-iot); --tile: var(--g-iot-tile); }
+
+/* Utilitários mínimos */
+.lx-mono { font-family: var(--lx-font-mono); font-variant-numeric: tabular-nums; }
+.lx-rotulo { font: var(--lx-t-rotulo); letter-spacing: var(--lx-t-rotulo-ls); text-transform: uppercase; color: var(--lx-text-3); }
+.lx-tile { display: inline-flex; align-items: center; justify-content: center; border-radius: var(--lx-r-tile);
+           background: var(--tile, var(--lx-brand)); color: #fff; flex-shrink: 0; }
+.lx-status { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; }
+.lx-status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.lx-status[data-s="ok"]   { color: var(--lx-ok); }
+.lx-status[data-s="warn"] { color: var(--lx-warn); }
+.lx-status[data-s="crit"] { color: var(--lx-crit); }
+.lx-status[data-s="info"] { color: var(--lx-info); }
+.lx-status[data-s="off"]  { color: var(--lx-off); }
+:focus-visible { outline: 2px solid var(--lx-focus); outline-offset: 2px; }

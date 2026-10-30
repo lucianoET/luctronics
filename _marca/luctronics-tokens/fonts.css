@@ -1,0 +1,6 @@
+/* Fontes locais (rede sem internet). Inter e JetBrains Mono — SIL Open Font License 1.1.
+   Subconjunto latino (inclui ç, ã, é, º…). Variáveis: um arquivo cobre todos os pesos. */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('./fonts/Inter-latin-var.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 100 800; font-display: swap;
+  src: url('./fonts/JetBrainsMono-latin-var.woff2') format('woff2'); }

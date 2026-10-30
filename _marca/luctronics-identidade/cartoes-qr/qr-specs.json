@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "luctronics",
+  "url": "https://luctronics.com.br",
+  "versao": 4,
+  "modulos": 33,
+  "modulo_mm": 1.33,
+  "ecc": "H",
+  "centro_livre": "9x9"
+ },
+ {
+  "slug": "aguada",
+  "url": "https://luctronics.com.br/q/aguada",
+  "versao": 4,
+  "modulos": 33,
+  "modulo_mm": 1.33,
+  "ecc": "H",
+  "centro_livre": "9x9"
+ },
+ {
+  "slug": "cmms",
+  "url": "https://luctronics.com.br/q/cmms",
+  "versao": 4,
+  "modulos": 33,
+  "modulo_mm": 1.33,
+  "ecc": "H",
+  "centro_livre": "9x9"
+ },
+ {
+  "slug": "refrigeracao",
+  "url": "https://luctronics.com.br/q/refrigeracao",
+  "versao": 5,
+  "modulos": 37,
+  "modulo_mm": 1.19,
+  "ecc": "H",
+  "centro_livre": "11x11"
+ }
+]

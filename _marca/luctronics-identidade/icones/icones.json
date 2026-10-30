@@ -1,0 +1,182 @@
+{
+ "ar-condicionado": {
+  "d": "M4 5h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z M6 10h12 M8 16v3 M12 16v5 M16 16v3",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "maquinas": {
+  "d": "M10 15a5 5 0 1 0 10 0a5 5 0 1 0 -10 0 M13.5 15a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0 M3 3l8.5 8.5 M15 8.5V10 M15 20v1.5 M8.5 15H10 M20 15h1.5",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "frota": {
+  "d": "M2 6h12v10H2z M14 9h4l3 3.5V16h-7 M4.5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M15.5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "eletrica": {
+  "d": "M13 3L5 14h7l-1 7 8-11h-7z",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "aviso-sonoro": {
+  "d": "M4 10v4h3l6 4V6l-6 4z M17 9.5a3.5 3.5 0 0 1 0 5 M19.5 7a7 7 0 0 1 0 10",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "predial": {
+  "d": "M5 21V4h14v17 M3 21h18 M9 8h2 M13 8h2 M9 12h2 M13 12h2 M10 21v-4h4v4",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "mapa": {
+  "d": "M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14",
+  "grupo": "Core",
+  "cor": "#1A2240"
+ },
+ "equipes": {
+  "d": "M6 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M3 20a6 6 0 0 1 12 0 M14.5 9a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M16.5 14.2A5 5 0 0 1 22 19",
+  "grupo": "Core",
+  "cor": "#1A2240"
+ },
+ "gestao": {
+  "d": "M4 4v16h16 M7 15l4-4 3 2 6-6 M16 7h4v4",
+  "grupo": "Core",
+  "cor": "#1A2240"
+ },
+ "paiois": {
+  "d": "M3 20h18 M5 20v-6a7 7 0 0 1 14 0v6 M10 20v-4h4v4 M12 7v2",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "areas-verdes": {
+  "d": "M5 19C5 10 11 5 20 4c-1 9-6 15-15 15z M5 19l8-8",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "calibracao": {
+  "d": "M4 17a8 8 0 1 1 16 0 M12 17l4-6 M10.8 17a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0 M6.3 11.3l1.2.9 M12 9v1.5 M17.7 11.3l-1.2.9",
+  "grupo": "Calibração",
+  "cor": "#6D28D9"
+ },
+ "energia-agua": {
+  "d": "M12 3c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z M12.8 10l-2.3 4h3l-2.3 4",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "aguada": {
+  "d": "M6 4h12a1 1 0 0 1 1 1v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z M5 12c2.3-1.5 4.7-1.5 7 0s4.7 1.5 7 0 M9 16h6",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "airq": {
+  "d": "M3 9h10a3 3 0 1 0-3-3 M3 15h13a3 3 0 1 1-3 3 M3 12h7",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "cameras": {
+  "d": "M5 7h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z M16 10.5l5-3v9l-5-3",
+  "grupo": "Segurança",
+  "cor": "#9F1239"
+ },
+ "rastreador": {
+  "d": "M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z M9.5 9a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0",
+  "grupo": "Produtos IoT",
+  "cor": "#0057FF"
+ },
+ "depositos": {
+  "d": "M10 13.5V5a2 2 0 0 1 4 0v8.5a4 4 0 1 1-4 0z M12 9v7",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "ordem-servico": {
+  "d": "M9 3h6v3H9z M7 4.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5.5a1 1 0 0 0-1-1h-1 M9 14l2 2 4-4",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "plataforma": {
+  "d": "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z",
+  "grupo": "Core",
+  "cor": "#1A2240"
+ },
+ "manutencao": {
+  "d": "M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-.5-.5-2.1z",
+  "grupo": "Manutenção",
+  "cor": "#C2410C"
+ },
+ "bms": {
+  "d": "M3 21h18 M5 21V10l7-5 7 5v11 M9 16a3 3 0 0 1 6 0 M7.5 13.5a6.5 6.5 0 0 1 9 0",
+  "grupo": "BMS",
+  "cor": "#0E7490"
+ },
+ "seguranca": {
+  "d": "M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z M9 12l2 2 4-4",
+  "grupo": "Segurança",
+  "cor": "#9F1239"
+ },
+ "acesso": {
+  "d": "M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z M7 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M6.5 16a2.5 2.5 0 0 1 5 0 M14 10h4 M14 13h3",
+  "grupo": "Segurança",
+  "cor": "#9F1239"
+ },
+ "estoque": {
+  "d": "M3 8l9-5 9 5v8l-9 5-9-5z M3 8l9 5 9-5 M12 13v8",
+  "grupo": "Core",
+  "cor": "#1A2240"
+ },
+ "sentinela": {
+  "d": "M10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M7.8 7.8a6 6 0 0 0 0 8.4 M16.2 7.8a6 6 0 0 1 0 8.4 M5 5a10 10 0 0 0 0 14 M19 5a10 10 0 0 1 0 14",
+  "grupo": "Produtos IoT",
+  "cor": "#0057FF"
+ },
+ "terminal": {
+  "d": "M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z M7 6h10v8H7z M10 18h4",
+  "grupo": "Produtos IoT",
+  "cor": "#0057FF"
+ },
+ "alerta": {
+  "d": "M12 4L2.5 20h19z M12 10v4 M12 17v.5",
+  "grupo": null,
+  "cor": null
+ },
+ "ok": {
+  "d": "M5 12.5l4.5 4.5L19 7.5",
+  "grupo": null,
+  "cor": null
+ },
+ "sinal": {
+  "d": "M2 9a15 15 0 0 1 20 0 M5 12.5a10 10 0 0 1 14 0 M8.5 16a5 5 0 0 1 7 0 M12 19.5v.01",
+  "grupo": null,
+  "cor": null
+ },
+ "sem-sinal": {
+  "d": "M3 3l18 18 M8.5 16a5 5 0 0 1 7 0 M5 12.5a10 10 0 0 1 3.6-2.2 M2 9a15 15 0 0 1 5-3.2 M15.4 10.3A10 10 0 0 1 19 12.5 M12 19.5v.01",
+  "grupo": null,
+  "cor": null
+ },
+ "bateria": {
+  "d": "M4 8h13a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z M21 11v2 M6 11v2 M9 11v2",
+  "grupo": null,
+  "cor": null
+ },
+ "prazo": {
+  "d": "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M12 7v5l3 2",
+  "grupo": null,
+  "cor": null
+ },
+ "qr": {
+  "d": "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h2v2h-2z M18 18h2v2h-2z M14 19h1 M19 14h1",
+  "grupo": null,
+  "cor": null
+ },
+ "buscar": {
+  "d": "M4 11a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M16 16l5 5",
+  "grupo": null,
+  "cor": null
+ },
+ "ajustes": {
+  "d": "M4 6h9 M19 6h1 M4 12h3 M13 12h7 M4 18h11 M13.5 6a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M7.5 12a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M15.5 18a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0",
+  "grupo": null,
+  "cor": null
+ }
+}
