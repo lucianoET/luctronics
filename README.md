@@ -21,7 +21,7 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 | `iot/firmware` | ~/DEV_luctronics/luctronics_firmware/platformio | lucianoET/aguada-firmware | Produtos IoT |
 | `iot/esphome` | ~/DEV_luctronics/luctronics_firmware/esphome | lucianoET/workspace_comunicador (privado) | Produtos IoT |
 | `_arquivo/cmms-monorepo` | ~/cmms-monorepo | lucianoET/arquivo-cmms (branch wip-2026-10-27) | arquivo |
-| `_arquivo/refrigeracao-svelte` | ~/cmms-monorepo/cmms-refrigeracao | backup: arquivo-cmms/refrigeracao-svelte | arquivo |
+| `_arquivo/refrigeracao-svelte` | ~/cmms-monorepo/cmms-refrigeracao | lucianoET/arquivo-cmms (branch refrigeracao-svelte) | arquivo |
 | `_arquivo/xpaiol` | ~/cmms-monorepo/cmms-paiol | lucianoET/arquivo-cmms (branch xpaiol) | arquivo |
 | `_ref/cmms-ReadOnly-ref` | ~/cmms-ReadOnly-ref | referência, só leitura | — |
 | `_marca/` | pasta real | identidade (logos, ícones, cartões QR) + tokens | Marca |
@@ -29,17 +29,8 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 
 **Pendências: veja `TODO.md`.**
 
-## ⚠ Código que só existe nesta máquina (fazer backup)
-O assistente não pôde criar o repositório de backup: o envio de código para fora foi bloqueado pela política de segurança da sessão. Rode você mesmo:
-```bash
-gh repo create lucianoET/arquivo-cmms --private
-U=https://github.com/lucianoET/arquivo-cmms.git
-git -C ~/cmms-monorepo                    push $U HEAD:refs/heads/monorepo-raiz
-git -C ~/cmms-monorepo/cmms-refrigeracao  push $U HEAD:refs/heads/refrigeracao-svelte
-git -C ~/cmms-monorepo/cmms-paiol         push $U HEAD:refs/heads/xpaiol
-```
-Isso salva só o **histórico** (commits). O `~/cmms-monorepo` também tem **1184 arquivos alterados e não commitados**, que continuam só no disco.
+## Backup ✅ (27/10, conferido em 30/10)
+`lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.
+Os repositórios da tabela estão em dia com o GitHub (sem commits locais pendentes).
 
-## Commits locais ainda não enviados
-- `aguada-web` +1 · `iot/firmware` (branch feat/airq-analisador-ac) +2 · `HAOS-Lucshouse` +1 · `DEV_luctronics` +1
-- `erp` (pmoc-overlay): branch `design-system-luctronics`, ainda sem push
+> No GitHub os atalhos (symlinks) aparecem como links quebrados: este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. O código fica nos repositórios da coluna GitHub.
