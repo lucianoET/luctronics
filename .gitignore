@@ -1,0 +1,20 @@
+# atalhos gerados por ./link.sh (cada máquina tem os seus)
+/erp
+/site
+/core/erp-core
+/manutencao/predial
+/manutencao/fonoclama
+/calibracao/calibracao
+/bms/aguada-web
+/bms/airq
+/bms/paiol
+/bms/ha-cmasm
+/seguranca/cftv
+/seguranca/acesso
+/seguranca/frigate
+/iot/firmware
+/iot/esphome
+/_arquivo/cmms-monorepo
+/_arquivo/refrigeracao-svelte
+/_arquivo/xpaiol
+/_ref/cmms-ReadOnly-ref
