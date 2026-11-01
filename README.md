@@ -33,4 +33,10 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 `lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.
 Os repositórios da tabela estão em dia com o GitHub (sem commits locais pendentes).
 
-> No GitHub os atalhos (symlinks) aparecem como links quebrados: este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. O código fica nos repositórios da coluna GitHub.
+> Este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. O código fica nos repositórios da coluna GitHub.
+
+## Atalhos em cada máquina
+Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
+- **lucnote**: usa os caminhos originais (`~/pmoc-overlay`, `~/cmms-monorepo/…`), então tudo fica como antes.
+- **lucmac** (dev/teste CMASM): não tem esses caminhos; o script acha o clone do mesmo repositório em `~/Dev`.
+Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo.
