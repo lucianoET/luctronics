@@ -49,9 +49,9 @@ P.append(f"""<section class="pg dark" style="padding:0">
 <div style="position:absolute;left:0;right:0;top:0;height:2.2mm;background:#0057FF"></div>
 <div style="position:absolute;left:18mm;top:20mm">{logo("luctronics-horizontal-descritor-negativo.svg", 52)}</div>
 <div style="position:absolute;left:18mm;right:18mm;bottom:40mm">
- <div class="eb"><span style="display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;background:#00C48C;margin-right:2mm"></span>Sistema em uso todos os dias</div>
- <h1 style="font-size:46pt;color:#fff">Toda a manutenção da sua instalação <em>num lugar só.</em></h1>
- <p style="font-size:13pt;margin-top:7mm;max-width:150mm">Ar-condicionado, elétrica, prédios, instrumentos, veículos e caixas d'água: cada serviço registrado, cada prazo lembrado e cada falha avisada antes de virar problema.</p>
+ <div class="eb" style="color:#7EB5FF">Apresentação institucional</div>
+ <h1 style="font-size:44pt;color:#fff">Controle, monitoramento e gestão de <em>infraestrutura.</em></h1>
+ <p style="font-size:13pt;margin-top:7mm;max-width:155mm">Soluções modulares e integradas para sistemas prediais, ativos e manutenção: plataforma de gestão, sensoriamento, automação e segurança eletrônica sob uma mesma arquitetura.</p>
 </div>
 <div class="foot" style="color:#8A95B0"><span>luctronics.com.br</span><span>Rio de Janeiro, RJ</span></div></section>""")
 
@@ -69,8 +69,8 @@ servicos = [
 cards = "".join(f'<div style="display:flex;gap:4mm;padding:5mm 0;border-top:1px solid #DDE3F0"><div class="tile" style="background:{c}">{ico(k, 24, "#fff")}</div><div><h3>{t}</h3><p>{d}</p></div></div>' for k, c, t, d in servicos)
 P.append(f"""<section class="pg">
 <div class="eb">O que fazemos</div>
-<h2>Instalação, manutenção e integração de equipamentos eletrônicos.</h2>
-<p style="font-size:11.5pt;max-width:160mm;margin-bottom:7mm">Do sensor na caixa d'água ao painel no computador do gestor: a Luctronics instala o equipamento, conecta ao sistema e cuida da manutenção. Base aberta (open-source), sem prender você a um fornecedor.</p>
+<h2>Soluções modulares e integradas.</h2>
+<p style="font-size:11.5pt;max-width:160mm;margin-bottom:7mm">Instalação, manutenção e integração de equipamentos eletrônicos, do sensor em campo ao painel de gestão. Arquitetura aberta (open-source), sem dependência de fornecedor único.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:9mm">{cards}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:66mm;background:#F4F6FB;padding:10mm 16mm">
 <div class="eb">Por que a Luctronics</div>
@@ -82,6 +82,7 @@ P.append(f"""<section class="pg">
 <div class="foot"><span>luctronics.com.br</span><span>02</span></div></section>""")
 
 # 3 — Sistema e sensores
+IDS = {'Ar-condicionado (PMOC)': 'cmms.refrigeracao', 'Calibração': 'cmms.calibracao', 'Vistoria predial': 'cmms.predial', 'Elétrica': 'cmms.eletrica', 'Máquinas': 'cmms.maquinas', 'Frota': 'cmms.frota', 'Aviso sonoro': 'cmms.fonoclama', 'Gestão e qualidade': 'cmms.gestao'}
 modulos = [("ar-condicionado", "Ar-condicionado (PMOC)", "170+ aparelhos no plano", "ok", "Em uso"),
            ("calibracao", "Calibração", "instrumentos e certificados", "ok", "Em uso"),
            ("predial", "Vistoria predial", "200+ itens pelas normas ABNT", "ok", "Em uso"),
@@ -90,20 +91,20 @@ modulos = [("ar-condicionado", "Ar-condicionado (PMOC)", "170+ aparelhos no plan
            ("frota", "Frota", "40+ veículos acompanhados", "ok", "Em uso"),
            ("aviso-sonoro", "Aviso sonoro", "amplificadores e sirenes", "ok", "Em uso"),
            ("gestao", "Gestão e qualidade", "indicadores e plano de ação", "dev", "Em implantação")]
-mod = "".join(f'<div style="display:flex;gap:3mm;align-items:center;padding:3.6mm 0;border-bottom:1px solid #EEF1F7"><span style="color:#0057FF">{ico(k, 20)}</span><div style="flex:1"><b style="font-size:9.5pt">{t}</b><br><span style="font-size:8.5pt;color:#8A95B0">{d}</span></div><span class="st {c}">{s}</span></div>' for k, t, d, c, s in modulos)
+mod = "".join(f'<div style="display:flex;gap:3mm;align-items:center;padding:3.6mm 0;border-bottom:1px solid #EEF1F7"><span style="color:#0057FF">{ico(k, 20)}</span><div style="flex:1"><b style="font-size:9.5pt">{t}</b> <span class="mono" style="font-size:7.5pt;color:#0057FF">{IDS[t]}</span><br><span style="font-size:8.5pt;color:#8A95B0">{d}</span></div><span class="st {c}">{s}</span></div>' for k, t, d, c, s in modulos)
 produtos = [("aguada", "Aguada", "Nível das caixas d'água e estado das bombas em tempo real, sem fio. Instala em horas.", "ok", "Disponível"),
             ("airq", "AirQ", "Mede o ar do ambiente e mostra se o ar-condicionado está trabalhando direito.", "dev", "Em desenvolvimento"),
             ("sentinela", "Sentinela", "Câmeras com IA: detecta pessoas, fogo e drones nas câmeras que você já tem.", "dev", "Em desenvolvimento"),
             ("rastreador", "Rastreador", "Grava o trajeto dos veículos mesmo sem sinal e envia quando encontra rede.", "dev", "Em desenvolvimento")]
 prod = "".join(f'<div style="background:#fff;border-radius:3mm;padding:5mm;display:flex;flex-direction:column;gap:2mm"><div style="display:flex;justify-content:space-between;align-items:center"><div class="tile" style="background:#0057FF;width:10mm;height:10mm">{ico(k, 20, "#fff")}</div><span class="st {c}">{s}</span></div><h3 style="margin:1mm 0 0">{t}</h3><p style="font-size:9pt">{d}</p></div>' for k, t, d, c, s in produtos)
 P.append(f"""<section class="pg">
-<div class="eb">O sistema</div>
-<h2>Não é promessa. <em>Já funciona.</em></h2>
-<p style="font-size:11pt;max-width:165mm;margin-bottom:5mm">Usado todos os dias pela equipe de manutenção de uma instituição, com 13 áreas no mesmo lugar. O acesso é restrito; para ver funcionando, agende uma demonstração.</p>
+<div class="eb">Plataforma</div>
+<h2><em>luctronics.cmms</em> — gestão da manutenção modular</h2>
+<p style="font-size:11pt;max-width:168mm;margin-bottom:5mm">Sistema Computadorizado de Gestão da Manutenção (CMMS) organizado em módulos independentes, que compartilham cadastro de ativos, ordens de serviço e indicadores. Em operação contínua numa instituição, com 13 áreas de manutenção. Demonstração mediante agendamento.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:9mm">{mod}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;padding:10mm 16mm 20mm;background:#F4F6FB">
 <div class="eb">Equipamentos e sensores</div>
-<h3 style="font-size:15pt;font-family:'Inter Display';letter-spacing:-.02em;margin-bottom:4mm">Sensores que avisam antes do problema</h3>
+<h3 style="font-size:15pt;font-family:'Inter Display';letter-spacing:-.02em;margin-bottom:4mm">Sensoriamento e monitoramento em tempo real</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">{prod}</div>
 <p style="font-size:8.5pt;margin-top:4mm">Os sensores conversam entre si sem fio e não precisam de Wi-Fi no local. Situação de cada um conforme dezembro de 2026.</p></div>
 <div class="foot"><span>luctronics.com.br</span><span>03</span></div></section>""")
@@ -120,7 +121,7 @@ passos = [("1", "Conversa", "Entendemos a instalação e o que mais dá trabalho
 pas = "".join(f'<div><div class="mono" style="font-size:20pt;font-weight:500;color:#0057FF">0{n}</div><h3>{t}</h3><p style="font-size:9pt">{d}</p></div>' for n, t, d in passos)
 P.append(f"""<section class="pg" style="padding-bottom:0">
 <div class="eb">Para quem</div>
-<h2>Para quem cuida de instalações de verdade.</h2>
+<h2>Aplicações</h2>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:5mm 0 12mm">{pub}</div>
 <div class="eb">Como funciona</div>
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;margin-bottom:10mm">{pas}</div>
@@ -129,8 +130,8 @@ P.append(f"""<section class="pg" style="padding-bottom:0">
 <div class="dark" style="position:absolute;left:0;right:0;bottom:0;height:98mm;padding:14mm 16mm;overflow:hidden">
  <div style="position:absolute;inset:0">{trace_pattern(794, 370, seed=8, op=.12)}</div>
  <div style="position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:10mm;align-items:end;height:100%">
-  <div><div class="eb">Fale com a gente</div><h2 style="color:#fff;font-size:26pt">Vamos ver se faz sentido <em>para você?</em></h2>
-  <p style="font-size:10.5pt">Demonstração sem compromisso. Você conversa direto com quem fez o sistema. Resposta em até 1 dia útil.</p></div>
+  <div><div class="eb">Fale com a gente</div><h2 style="color:#fff;font-size:26pt">Agende uma <em>demonstração técnica.</em></h2>
+  <p style="font-size:10.5pt">Apresentação com dados de exemplo ou com uma amostra da sua instalação, conduzida pela equipe de desenvolvimento. Retorno em até 1 dia útil.</p></div>
   <div style="font-size:11pt;line-height:2;color:#F4F6FB">
    <div class="mono" style="font-size:8pt;color:#8A95B0;letter-spacing:.08em">SITE</div><div style="font-weight:700;font-size:14pt;margin-bottom:2mm">luctronics.com.br</div>
    <div class="mono" style="font-size:8pt;color:#8A95B0;letter-spacing:.08em">E-MAIL · WHATSAPP</div><div class="mono">luctronics@gmail.com</div><div class="mono">+55 21 99139-8668</div>

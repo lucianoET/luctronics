@@ -7,7 +7,7 @@ os.makedirs(OUT, exist_ok=True)
 WORD = "luctronics"
 WFONT = "InterDisplay-Bold.otf"
 TRACK = -0.025
-DESC = "MANUTENÇÃO & MONITORAMENTO"
+DESC = "CONTROLE · MONITORAMENTO · GESTÃO"
 
 
 def knockout_tile(color, x=0, y=0, s=1.0, mid="m"):

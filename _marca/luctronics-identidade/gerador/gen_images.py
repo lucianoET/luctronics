@@ -92,13 +92,13 @@ def hero(w, h, title_px, pad, logo_h, chips=True, seed=3):
 <div class="pat">{pat}</div><div class="bar"></div>
 <div style="position:relative;height:{logo_h}px">{logo_neg.replace('<svg', f'<svg style="height:{logo_h}px;width:auto"', 1)}</div>
 <div style="position:relative">
- <div class="eyebrow" style="margin-bottom:18px"><i></i>Sistema em uso</div>
- <h1 style="font-size:{title_px}px">Toda a manutenção da sua instalação <em>num lugar só</em></h1>
- <p class="sub" style="font-size:{title_px*0.4:.0f}px;margin-top:18px">Ar-condicionado · elétrica · prédios · instrumentos · veículos · água</p>
+ <div class="eyebrow" style="margin-bottom:18px;color:#7EB5FF"><i style="background:#7EB5FF;box-shadow:0 0 0 6px rgba(126,181,255,.18)"></i>luctronics.cmms</div>
+ <h1 style="font-size:{title_px}px">Controle, monitoramento e gestão de <em>infraestrutura</em></h1>
+ <p class="sub" style="font-size:{title_px*0.42:.0f}px;margin-top:18px">Soluções modulares e integradas para sistemas prediais, ativos e manutenção.</p>
 </div>
 <div style="position:relative;display:flex;justify-content:space-between;align-items:center">
  <span class="url">luctronics.com.br</span>
- {'<div class="chips"><span class="chip">Manutenção</span><span class="chip">Sensores IoT</span><span class="chip">Monitoramento</span></div>' if chips else ''}
+ {'<div class="chips"><span class="chip">Gestão da manutenção</span><span class="chip">Sensores IoT</span><span class="chip">Automação predial</span></div>' if chips else ''}
 </div></div>"""
 
 
@@ -110,8 +110,8 @@ w, h = 1584, 396
 build("linkedin-banner-1584x396", w, h, f"""<div class="frame dark" style="width:{w}px;height:{h}px">
 <div class="pat">{trace_pattern(w, h, seed=11)}</div><div class="bar"></div>
 <div style="position:absolute;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right;width:900px">
- <h1 style="font-size:54px">Manutenção e monitoramento<br><em>de instalações, num lugar só</em></h1>
- <p class="sub" style="font-size:22px;margin-top:16px">Sistema de manutenção · sensores sem fio · integração de equipamentos</p>
+ <h1 style="font-size:54px">Controle, monitoramento e<br>gestão de <em>infraestrutura</em></h1>
+ <p class="sub" style="font-size:22px;margin-top:16px">Soluções modulares e integradas para sistemas prediais, ativos e manutenção</p>
  <span class="url" style="margin-top:20px">luctronics.com.br</span>
 </div></div>""")
 
@@ -126,8 +126,8 @@ build("post-quadrado-1080", w, h, f"""<div class="frame dark" style="width:{w}px
 <div class="pat">{trace_pattern(w, h, seed=21)}</div><div class="bar"></div>
 <div style="position:relative">{logo_neg.replace('<svg', '<svg style="height:64px;width:auto"', 1)}</div>
 <div style="position:relative">
- <div class="eyebrow" style="margin-bottom:26px;font-size:26px"><i></i>Avisa antes de virar problema</div>
- <h1 style="font-size:96px">Cada serviço registrado. Cada prazo <em>lembrado.</em></h1>
+ <div class="eyebrow" style="margin-bottom:26px;font-size:26px;color:#7EB5FF"><i style="background:#7EB5FF"></i>luctronics.cmms</div>
+ <h1 style="font-size:92px">Gestão da manutenção com <em>rastreabilidade</em> e controle.</h1>
 </div>
 <div style="position:relative;display:flex;justify-content:space-between;align-items:center"><span class="url" style="font-size:28px">luctronics.com.br</span>
 <span class="chip" style="font-size:24px">Agende uma demonstração</span></div></div>""")
@@ -138,9 +138,9 @@ build("story-1080x1920", w, h, f"""<div class="frame dark" style="width:{w}px;he
 <div class="pat">{trace_pattern(w, h, seed=31)}</div><div class="bar"></div>
 <div style="position:relative">{logo_neg.replace('<svg', '<svg style="height:72px;width:auto"', 1)}</div>
 <div style="position:relative">
- <div class="eyebrow" style="margin-bottom:30px;font-size:28px"><i></i>Sistema em uso</div>
- <h1 style="font-size:110px">Toda a manutenção <em>num lugar só</em></h1>
- <p class="sub" style="font-size:38px;margin-top:30px;line-height:1.35">Ar-condicionado, elétrica, prédios, instrumentos, veículos e caixas d'água.</p>
+ <div class="eyebrow" style="margin-bottom:30px;font-size:28px;color:#7EB5FF"><i style="background:#7EB5FF"></i>luctronics.cmms</div>
+ <h1 style="font-size:104px">Controle, monitoramento e gestão de <em>infraestrutura</em></h1>
+ <p class="sub" style="font-size:38px;margin-top:30px;line-height:1.35">Soluções modulares e integradas para sistemas prediais, ativos e manutenção.</p>
 </div>
 <div style="position:relative"><span class="chip" style="font-size:32px;padding:18px 30px">Agende uma demonstração → luctronics.com.br</span></div></div>""")
 
@@ -149,6 +149,6 @@ w, h = 600, 140
 build("assinatura-email-600x140", w, h, f"""<div style="width:{w}px;height:{h}px;background:#fff;display:flex;align-items:center;gap:22px;padding:0 20px;border-left:5px solid #0057FF">
 <div style="height:46px">{logo_pos.replace('<svg', '<svg style="height:46px;width:auto"', 1)}</div>
 <div style="border-left:1px solid #DDE3F0;padding-left:20px;font-size:14px;color:#4A5578;line-height:1.55">
-<b style="color:#0A0F1E;font-size:15px">Manutenção e monitoramento</b><br>luctronics.com.br<br><span style="font-family:'JetBrains Mono';font-size:13px">luctronics@gmail.com</span></div></div>""")
+<b style="color:#0A0F1E;font-size:15px">Controle · monitoramento · gestão</b><br>luctronics.com.br<br><span style="font-family:'JetBrains Mono';font-size:13px">luctronics@gmail.com</span></div></div>""")
 
 print(sorted(os.listdir(OUT)))

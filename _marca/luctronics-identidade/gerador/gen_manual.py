@@ -70,11 +70,11 @@ pages.append(f"""<section class="pg dark" style="padding:0">
 # 2 Essência
 page(2, "Essência", f"""
 <div class="grid" style="grid-template-columns:1.2fr 1fr;gap:16mm">
-<div><h1>Tecnologia que cuida<br>da instalação.</h1>
-<p class="lead">A Luctronics instala, mantém e integra equipamentos eletrônicos, e reúne tudo num sistema de manutenção e monitoramento. A marca precisa transmitir três coisas ao mesmo tempo: <b>engenharia de verdade</b>, <b>simplicidade para quem usa</b> e <b>presença constante</b> (o sistema avisa antes do problema).</p></div>
+<div><h1>Controle, monitoramento<br>e gestão de infraestrutura.</h1>
+<p class="lead">A Luctronics oferece soluções modulares e integradas para sistemas prediais, ativos e manutenção: instala, mantém e integra equipamentos eletrônicos e reúne tudo na plataforma luctronics.cmms. A marca precisa transmitir três coisas ao mesmo tempo: <b>engenharia de verdade</b>, <b>simplicidade para quem usa</b> e <b>presença constante</b> (o sistema avisa antes do problema).</p></div>
 <div class="grid" style="gap:5mm">
  <div><h2>Precisa</h2><p>Números e prazos reais. Nada de promessa vaga.</p></div>
- <div><h2>Próxima</h2><p>Quem fez o sistema atende. Linguagem simples, sem jargão na primeira conversa.</p></div>
+ <div><h2>Modular</h2><p>Cada área é um módulo independente (cmms.&lt;módulo&gt;) sobre a mesma base de ativos e ordens de serviço.</p></div>
  <div><h2>Conectada</h2><p>Sensores, câmeras, redes e pessoas no mesmo lugar. A trilha de circuito é a metáfora visual.</p></div>
 </div></div>""")
 
@@ -213,24 +213,41 @@ page(12, "Padrão gráfico e aplicações", f"""
 <img src="file://{R}/imagens/post-quadrado-1080.png" style="width:100%;border-radius:2mm">
 <img src="file://{R}/imagens/avatar-perfil-800.png" style="width:100%;border-radius:50%"></div>""")
 
-# 13 Voz
-page(13, "Tom de voz", f"""
+# 13 Arquitetura de nomes
+page(13, "Arquitetura de nomes", f"""
+<div class="grid" style="grid-template-columns:1fr 1.3fr;gap:14mm;align-items:center">
+<div><h1 style="font-size:24pt">Uma marca,<br>uma plataforma,<br>módulos.</h1>
+<p class="lead">Nomes técnicos em minúsculas e notação de ponto, sempre em JetBrains Mono quando aparecem como identificador. Na fala e no título, o nome por extenso.</p>
+<p style="margin-top:4mm"><b>CMMS</b> = <i>Computerized Maintenance Management System</i>, Sistema Computadorizado de Gestão da Manutenção. Termo padrão de mercado e de editais: não usar outra expansão.</p></div>
+<div style="font-family:'JetBrains Mono';font-size:11pt;line-height:2.1;color:#1A2240">
+<div style="display:flex;gap:4mm;align-items:center">{logo("simbolo.svg", 34)}<b style="font-size:15pt">luctronics</b><span style="color:#8A95B0;font-size:9pt">· marca</span></div>
+<div style="padding-left:12mm;border-left:2px solid #C5D6FF;margin-left:6mm">
+<div><b style="color:#0057FF">luctronics.cmms</b> <span style="color:#8A95B0;font-size:9pt">· plataforma de gestão</span></div>
+<div style="padding-left:8mm;font-size:10pt">cmms.refrigeracao · cmms.calibracao · cmms.predial<br>cmms.eletrica · cmms.maquinas · cmms.frota<br>cmms.fonoclama · cmms.gestao</div>
+<div style="margin-top:2mm"><b style="color:#0057FF">Produtos IoT</b> <span style="color:#8A95B0;font-size:9pt">· nome próprio, sem prefixo</span></div>
+<div style="padding-left:8mm;font-size:10pt">Aguada · AirQ · Sentinela · Rastreador</div>
+<div style="margin-top:2mm"><b>&lt;cliente&gt;.cmms</b> <span style="color:#8A95B0;font-size:9pt">· instância implantada, ex.: cmasm.cmms</span></div>
+<div style="padding-left:8mm;font-size:9pt;color:#B45309">Uso interno: nunca em material público.</div>
+</div></div></div>""")
+
+# 14 Voz
+page(14, "Tom de voz", f"""
 <div class="grid" style="grid-template-columns:1fr 1fr;gap:14mm">
-<div><h1 style="font-size:24pt">Fala como quem<br>faz manutenção.</h1>
-<ul style="margin-top:3mm"><li>Linguagem simples na primeira conversa; o detalhe técnico fica nas páginas específicas.</li>
-<li>Mostrar, não prometer: “já funciona”, com o que está em uso hoje.</li>
+<div><h1 style="font-size:24pt">Técnico, preciso,<br>sem jargão vazio.</h1>
+<ul style="margin-top:3mm"><li>Registro formal e técnico na comunicação institucional; termos de mercado (CMMS, PMOC, IoT) com explicação na primeira menção.</li>
+<li>Afirmar só o que está em operação; o resto leva o status correspondente.</li>
 <li>Status sempre honesto: <span class="tag" style="background:#E6F9F3;color:#00865F">DISPONÍVEL</span> <span class="tag" style="background:#FEF3E2;color:#B45309">EM TESTE</span> <span class="tag" style="background:#EEF3FF;color:#003FCC">EM DESENVOLVIMENTO</span></li>
 <li>Sem nome pessoal na comunicação comercial; a marca fala como equipe.</li>
 <li>Sem dados que identifiquem clientes ou inventários reais; use números arredondados (“170+”).</li></ul></div>
 <div class="grid" style="gap:5mm">
-<div style="border-left:3px solid #00C48C;padding-left:5mm"><span class="cap">ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Avisa a falha antes de virar problema.”</p></div>
-<div style="border-left:3px solid #EF4444;padding-left:5mm"><span class="cap">NÃO ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Plataforma disruptiva de IIoT com analytics preditivo.”</p></div>
-<div style="border-left:3px solid #00C48C;padding-left:5mm"><span class="cap">ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Você conversa direto com quem fez o sistema.”</p></div>
+<div style="border-left:3px solid #00C48C;padding-left:5mm"><span class="cap">ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Monitoramento contínuo com alerta por limite configurável.”</p></div>
+<div style="border-left:3px solid #EF4444;padding-left:5mm"><span class="cap">NÃO ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Plataforma disruptiva com IA que revoluciona sua manutenção.”</p></div>
+<div style="border-left:3px solid #00C48C;padding-left:5mm"><span class="cap">ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Suporte prestado pela própria equipe de desenvolvimento.”</p></div>
 <div style="border-left:3px solid #EF4444;padding-left:5mm"><span class="cap">NÃO ASSIM</span><p style="color:#1A2240;font-size:11.5pt">“Abra um chamado em nossa central de atendimento.”</p></div>
 </div></div>""")
 
-# 14 Arquivos
-page(14, "Arquivos", f"""
+# 15 Arquivos
+page(15, "Arquivos", f"""
 <h1 style="font-size:24pt">Onde está cada coisa</h1>
 <div class="grid" style="grid-template-columns:1fr 1fr;gap:6mm 14mm;font-size:10pt">
 <div><h2>logo/</h2><p>SVG em curvas (não precisa de fonte) + PNG em 600, 1200 e 2400 px de largura. <span class="mono">favicon.svg</span>, <span class="mono">favicon.ico</span>, <span class="mono">apple-touch-icon.png</span>.</p></div>

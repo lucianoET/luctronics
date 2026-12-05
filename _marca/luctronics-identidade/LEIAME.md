@@ -4,10 +4,10 @@
 - **Símbolo:** o "L" virou uma trilha de circuito com curva de 45° terminando numa via (anel). O desenho v0.1 (degrau + nó cheio) lia como "Lr" em tamanho pequeno. Aprovado em 05/12/2026.
 - **Logotipo:** mesmo nome, Inter Display Bold em curvas, uma cor só. No negativo o bloco fica Azul Sinal.
 - **Favicon** com traço mais grosso para 16–48 px, mais `favicon.ico` e `apple-touch-icon.png`.
-- **Novas versões:** com descritor ("MANUTENÇÃO & MONITORAMENTO"), vertical negativo, mono branco, símbolo "online" (via verde, só em interface).
+- **Novas versões:** com descritor ("CONTROLE · MONITORAMENTO · GESTÃO"), vertical negativo, mono branco, símbolo "online" (via verde, só em interface).
 - **3 ícones novos** de serviço em `icones/traco/`, `sprite.svg` e `icones.json`: `domotica`, `redes`, `controle-industrial`. Ainda faltam em `contorno/` e `app/`.
 - **`imagens/`:** OG do site, prévia do GitHub, banner LinkedIn, post, story, avatar, assinatura de e-mail e o padrão de trilhas em SVG.
-- **`docs/`:** manual de marca (PDF, 14 págs.) e brochura comercial (PDF, 4 págs.).
+- **`docs/`:** manual de marca (PDF, 15 págs., inclui arquitetura de nomes luctronics.cmms / cmms.<módulo>) e brochura comercial (PDF, 4 págs.).
 - **`gerador/`:** scripts Python + Chrome headless que geram logos, imagens, manual e brochura. `LX_SIMBOLO=A` regera com o símbolo v0.1.
 - Cores, fontes e tokens: **sem mudança**.
 
