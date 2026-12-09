@@ -23,7 +23,8 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 | `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |
 | `_arquivo/cmms-monorepo` · `refrigeracao-svelte` · `xpaiol` · `airq` | monorepo antigo e seus restos | lucianoET/arquivo-cmms | arquivo |
 | `_ref/cmms-ReadOnly-ref` | material de referência, só leitura (não é módulo nem código ativo) | — (sem git) | só no lucnote |
-| `_marca/`, `luctronics-identidade/` | identidade, ícones, tokens (pastas reais) | este repo | — |
+| `_marca/luctronics-identidade/` | identidade **v1.0** (logos, ícones, cartões QR, manual, gerador) — fonte única da marca | este repo | — |
+| `_marca/luctronics-tokens/` | tokens de cor/tipo e fontes — **fonte**; `pmoc/shared/luctronics-tokens.css` e `fonts.css` são cópias | este repo | — |
 | `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | — |
 
 A fonte da tabela é o `links.tsv`. Na lucmac, os repositórios parados ficam em `~/Dev/_arquivo/` (o `link.sh` acha os clones lá).
@@ -34,7 +35,7 @@ A fonte da tabela é o `links.tsv`. Na lucmac, os repositórios parados ficam em
 `lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.
 Os repositórios da tabela estão em dia com o GitHub (sem commits locais pendentes).
 
-> Este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. O código fica nos repositórios da coluna GitHub.
+> Este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. A identidade v0.1 (antiga pasta `luctronics-identidade/` na raiz) foi removida em 09/12/2026; está no histórico do git. O código fica nos repositórios da coluna GitHub.
 
 ## Atalhos em cada máquina
 Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
