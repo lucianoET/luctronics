@@ -3,6 +3,7 @@
 /_arquivo/calibracao-siscalib
 /_arquivo/cftv
 /_arquivo/cmms-monorepo
+/_arquivo/erp-core
 /_arquivo/fonoclama-antigo
 /_arquivo/frigate
 /_arquivo/predial-antigo
@@ -16,7 +17,6 @@
 /bms/paiol-pmoc
 /calibracao/calibracao
 /compras/licita
-/core/erp-core
 /erp
 /iot/esphome
 /iot/firmware
