@@ -1,21 +1,44 @@
 # Atalhos do índice. Gerados por ./link.sh em cada máquina (não ficam no git).
-# atalho	caminho original (relativo ao $HOME)	repositório[:subpasta]
+# atalho	caminho original (relativo ao $HOME, lucnote)	repositório[:subpasta]
+#
+# --- Plataforma (ativo) ---
 erp	pmoc-overlay	pmoc
-site	DEV_luctronics/luctronics-site	luctronics-site
 core/erp-core	cmms-monorepo/cmms-erp	cmms.erp
-manutencao/predial	cmms-monorepo/cmms-predial	cmms.predial
-manutencao/fonoclama	cmms-monorepo/cmms-fonoclama	cmms.fonoclama
-calibracao/calibracao	cmms-monorepo/cmms-calibracao	cmms.calibracao
+# --- Manutenção: módulos vivos dentro do pmoc ---
+manutencao/refrigeracao	pmoc-overlay/refrigeracao	pmoc:refrigeracao
+manutencao/maquinas	pmoc-overlay/maquinas	pmoc:maquinas
+manutencao/transportes	pmoc-overlay/transportes	pmoc:transportes
+manutencao/eletrica	pmoc-overlay/eletrica	pmoc:eletrica
+manutencao/fonoclama	pmoc-overlay/fonoclama	pmoc:fonoclama
+manutencao/predial	pmoc-overlay/predial	pmoc:predial
+manutencao/reparos	pmoc-overlay/reparos	pmoc:reparos
+manutencao/gestao	pmoc-overlay/gestao	pmoc:gestao
+calibracao/calibracao	pmoc-overlay/calibracao	pmoc:calibracao
+# --- Mapa e planta ---
+mapa/mapa	pmoc-overlay/mapa	pmoc:mapa
+mapa/planta-mestre	planta-mestre-cmasm	planta-mestre-cmasm
+# --- BMS / supervisão ---
 bms/aguada-web	DEV_luctronics/luctronics_firmware/aguada-web	aguada-web
-bms/airq	cmms-monorepo/AirQ	arquivo-cmms:AirQ
-bms/paiol	cmms-monorepo/cmms.paiol	cmms.paiol
 bms/ha-cmasm	DEV_HAOS/HAOS-figate-aguada	ha-cmasm
-seguranca/cftv	cmms-monorepo/cmms-cftv	cmms.cftv
-seguranca/acesso	cmms-monorepo/cmms-seguranca	cmms.seguranca
-seguranca/frigate	DEV_Frigate	frigate
+bms/paiol-pmoc	pmoc-overlay/paiois	pmoc:paiois
+bms/paiol-local	cmms-monorepo/cmms.paiol	cmms.paiol
+# --- Produtos IoT ---
 iot/firmware	DEV_luctronics/luctronics_firmware/platformio	aguada-firmware
 iot/esphome	DEV_luctronics/luctronics_firmware/esphome	esphome-devices
+# --- Compras ---
+compras/licita	licita	licita
+# --- Site ---
+site	DEV_luctronics/luctronics-site	luctronics-site
+# --- Arquivo (parado, só consulta) ---
 _arquivo/cmms-monorepo	cmms-monorepo	arquivo-cmms
 _arquivo/refrigeracao-svelte	cmms-monorepo/cmms-refrigeracao	arquivo-cmms:cmms-refrigeracao
 _arquivo/xpaiol	cmms-monorepo/cmms-paiol	arquivo-cmms:cmms-paiol
+_arquivo/airq	cmms-monorepo/AirQ	arquivo-cmms:AirQ
+_arquivo/calibracao-siscalib	cmms-monorepo/cmms-calibracao	cmms.calibracao
+_arquivo/predial-antigo	cmms-monorepo/cmms-predial	cmms.predial
+_arquivo/fonoclama-antigo	cmms-monorepo/cmms-fonoclama	cmms.fonoclama
+_arquivo/cftv	cmms-monorepo/cmms-cftv	cmms.cftv
+_arquivo/seguranca-acesso	cmms-monorepo/cmms-seguranca	cmms.seguranca
+_arquivo/frigate	DEV_Frigate	frigate
+# --- Referência (não é módulo; pasta local do lucnote, sem git) ---
 _ref/cmms-ReadOnly-ref	cmms-ReadOnly-ref	-

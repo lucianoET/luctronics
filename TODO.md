@@ -29,8 +29,12 @@ gh pr create --base main --title "Design system Luctronics: tokens, portal ERP, 
   - `aguada-firmware` ×3: `DEV_ESP32 firmwares/.delete/…`, `DEV_luctronics/.reference/…` e `iot/firmware`
   - `xCFTV` ×2: `DEV_Frigate/xCFTV` (07/2026) e `cmms-monorepo/cmms-cftv` (08/2026)
   - `xSeguranca` ×2 · `cmms.calibracao` ×3 · `workspace_comunicador` ×3
-- [ ] Paiol: escolher entre `cmms.paiol` (09/2026, mais recente) e `xpaiol` (arquivo).
+- [ ] Paiol: `xpaiol` está arquivado. Restam duas versões vivas que divergiram: `pmoc/paiois` (nuvem) e `cmms.paiol` (rede interna, tem `cadastro.py`, `gerar_inventario.py` e `inventario.json` a mais no coletor). Decidir se ficam as duas (nuvem + local) ou se uma absorve a outra.
 - [ ] Opcional: mover as pastas de verdade para `~/luctronics/…` (hoje são atalhos). Antes, pare o `bridge.py`, que roda de dentro de `iot/firmware`.
+
+- [x] (09/12) Índice reorganizado: módulos vivos apontam para as subpastas do `pmoc`; repositórios parados (`cmms.calibracao`, `cmms.predial`, `cmms.fonoclama`, `cmms.cftv`, `cmms.seguranca`, `frigate`, `arquivo-cmms`) foram para `_arquivo/` no índice e em `~/Dev/_arquivo/` na lucmac. Novos atalhos: `mapa/planta-mestre`, `compras/licita`.
+- [ ] Calibração: o `pmoc/calibracao` tem 38 instrumentos; o SisCalib (`cmms.calibracao`) tinha 496 e a decisão de 10/2026 era instalar localmente. Confirmar qual é o oficial.
+- [ ] No lucnote: rodar `git pull && ./link.sh` aqui e conferir que `~/pmoc-overlay/<módulo>` existe para cada atalho de `manutencao/`.
 
 ## 5. Design system — falta aplicar
 - [ ] **Refrigeração v2.8, Calibração e Mapa** não usam os tokens novos. Isso é decisão registrada nos testes (D-04, D-05, D-01): esses módulos não podem referenciar `shared/`. Se quiser os tokens neles, a decisão precisa mudar primeiro.

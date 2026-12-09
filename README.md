@@ -3,29 +3,30 @@
 Esta pasta é um **índice**: cada item é um atalho (symlink) para onde o código já está. Nada foi movido, então nenhum caminho antigo quebrou (VS Code, Claude, o `bridge.py` rodando, os submódulos).
 Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 
-| Pasta | Aponta para | GitHub | Grupo |
+| Pasta | O que é | GitHub | Estado |
 |---|---|---|---|
-| `erp` | ~/pmoc-overlay | lucianoET/pmoc (**ao vivo**, pmoc-orcin) | Plataforma |
-| `site` | ~/DEV_luctronics/luctronics-site | lucianoET/luctronics-site | Site |
-| `core/erp-core` | ~/cmms-monorepo/cmms-erp | lucianoET/cmms.erp | Core |
-| `manutencao/predial` | ~/cmms-monorepo/cmms-predial | lucianoET/cmms.predial | Manutenção |
-| `manutencao/fonoclama` | ~/cmms-monorepo/cmms-fonoclama | lucianoET/xFonoclama | Manutenção |
-| `calibracao/calibracao` | ~/cmms-monorepo/cmms-calibracao | lucianoET/cmms.calibracao | Calibração |
-| `bms/aguada-web` | ~/DEV_luctronics/luctronics_firmware/aguada-web | lucianoET/aguada-web | BMS |
-| `bms/airq` | ~/cmms-monorepo/AirQ | — (sem git próprio) | BMS |
-| `bms/paiol` | ~/cmms-monorepo/cmms.paiol | lucianoET/cmms.paiol | BMS |
-| `bms/ha-cmasm` | ~/DEV_HAOS/HAOS-figate-aguada | lucianoET/HAOS-figate-aguada | BMS |
-| `seguranca/cftv` | ~/cmms-monorepo/cmms-cftv | lucianoET/xCFTV | Segurança |
-| `seguranca/acesso` | ~/cmms-monorepo/cmms-seguranca | lucianoET/xSeguranca | Segurança |
-| `seguranca/frigate` | ~/DEV_Frigate | — (sem remoto) | Segurança |
-| `iot/firmware` | ~/DEV_luctronics/luctronics_firmware/platformio | lucianoET/aguada-firmware | Produtos IoT |
-| `iot/esphome` | ~/DEV_luctronics/luctronics_firmware/esphome | lucianoET/workspace_comunicador (privado) | Produtos IoT |
-| `_arquivo/cmms-monorepo` | ~/cmms-monorepo | lucianoET/arquivo-cmms (branch wip-2026-10-27) | arquivo |
-| `_arquivo/refrigeracao-svelte` | ~/cmms-monorepo/cmms-refrigeracao | lucianoET/arquivo-cmms (branch refrigeracao-svelte) | arquivo |
-| `_arquivo/xpaiol` | ~/cmms-monorepo/cmms-paiol | lucianoET/arquivo-cmms (branch xpaiol) | arquivo |
-| `_ref/cmms-ReadOnly-ref` | ~/cmms-ReadOnly-ref | referência, só leitura | — |
-| `_marca/` | pasta real | identidade (logos, ícones, cartões QR) + tokens | Marca |
-| `luctronics-arvore-de-nomes.xlsx` | arquivo real | árvore de nomes, repositório e pasta de cada app | — |
+| `erp` | plataforma ERP/PMOC inteira | lucianoET/pmoc | **ativo** (produção na Cloudflare) |
+| `core/erp-core` | núcleo FastAPI + SQLite | lucianoET/cmms.erp | **ativo** |
+| `manutencao/{refrigeracao,maquinas,transportes,eletrica,fonoclama,predial,reparos,gestao}` | módulos do pmoc | lucianoET/pmoc (subpastas) | **ativo** |
+| `calibracao/calibracao` | módulo de calibração do pmoc | lucianoET/pmoc:calibracao | **ativo** |
+| `mapa/mapa` · `mapa/planta-mestre` | mapa Leaflet do pmoc · planta vetorial | pmoc:mapa · lucianoET/planta-mestre-cmasm | **ativo** |
+| `bms/aguada-web` | supervisório Aguada | lucianoET/aguada-web | **ativo** |
+| `bms/ha-cmasm` | Home Assistant do CMASM | lucianoET/ha-cmasm | **ativo** |
+| `bms/paiol-pmoc` | paióis na nuvem (Supabase) | lucianoET/pmoc:paiois | **ativo** — ver TODO §4 |
+| `bms/paiol-local` | paióis na rede interna (coletor + SE-10) | lucianoET/cmms.paiol | **ativo** — ver TODO §4 |
+| `iot/firmware` | firmware ESP32 (node, gateway, comunicador) | lucianoET/aguada-firmware | **ativo** |
+| `iot/esphome` | dispositivos ESPHome | lucianoET/esphome-devices | ativo |
+| `compras/licita` | ferramentas de licitação/PNCP | lucianoET/licita | **ativo** |
+| `site` | luctronics.com | lucianoET/luctronics-site | **ativo** |
+| `_arquivo/calibracao-siscalib` | SisCalib standalone (496 instrumentos) | lucianoET/cmms.calibracao | parado desde 08/2026 |
+| `_arquivo/predial-antigo` · `fonoclama-antigo` | versões antes do pmoc | cmms.predial · cmms.fonoclama | substituídos pelo pmoc |
+| `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |
+| `_arquivo/cmms-monorepo` · `refrigeracao-svelte` · `xpaiol` · `airq` | monorepo antigo e seus restos | lucianoET/arquivo-cmms | arquivo |
+| `_ref/cmms-ReadOnly-ref` | material de referência, só leitura (não é módulo nem código ativo) | — (sem git) | só no lucnote |
+| `_marca/`, `luctronics-identidade/` | identidade, ícones, tokens (pastas reais) | este repo | — |
+| `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | — |
+
+A fonte da tabela é o `links.tsv`. Na lucmac, os repositórios parados ficam em `~/Dev/_arquivo/` (o `link.sh` acha os clones lá).
 
 **Pendências: veja `TODO.md`.**
 
@@ -39,4 +40,4 @@ Os repositórios da tabela estão em dia com o GitHub (sem commits locais penden
 Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
 - **lucnote**: usa os caminhos originais (`~/pmoc-overlay`, `~/cmms-monorepo/…`), então tudo fica como antes.
 - **lucmac** (dev/teste CMASM): não tem esses caminhos; o script acha o clone do mesmo repositório em `~/Dev`.
-Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo.
+Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo. O script também apaga os atalhos que saíram do `links.tsv` (só symlinks) e regera o `.gitignore`.
