@@ -2,24 +2,24 @@
 # atalho	caminho original (relativo ao $HOME, lucnote)	repositório[:subpasta]
 #
 # --- Plataforma (ativo) ---
-erp	pmoc-overlay	pmoc
+erp	pmoc-overlay	cmms
 # --- Manutenção: módulos vivos dentro do pmoc ---
-manutencao/refrigeracao	pmoc-overlay/refrigeracao	pmoc:refrigeracao
-manutencao/maquinas	pmoc-overlay/maquinas	pmoc:maquinas
-manutencao/transportes	pmoc-overlay/transportes	pmoc:transportes
-manutencao/eletrica	pmoc-overlay/eletrica	pmoc:eletrica
-manutencao/fonoclama	pmoc-overlay/fonoclama	pmoc:fonoclama
-manutencao/predial	pmoc-overlay/predial	pmoc:predial
-manutencao/reparos	pmoc-overlay/reparos	pmoc:reparos
-manutencao/gestao	pmoc-overlay/gestao	pmoc:gestao
-calibracao/calibracao	pmoc-overlay/calibracao	pmoc:calibracao
+manutencao/refrigeracao	pmoc-overlay/refrigeracao	cmms:refrigeracao
+manutencao/maquinas	pmoc-overlay/maquinas	cmms:maquinas
+manutencao/transportes	pmoc-overlay/transportes	cmms:transportes
+manutencao/eletrica	pmoc-overlay/eletrica	cmms:eletrica
+manutencao/fonoclama	pmoc-overlay/fonoclama	cmms:fonoclama
+manutencao/predial	pmoc-overlay/predial	cmms:predial
+manutencao/reparos	pmoc-overlay/reparos	cmms:reparos
+manutencao/gestao	pmoc-overlay/gestao	cmms:gestao
+calibracao/calibracao	pmoc-overlay/calibracao	cmms:calibracao
 # --- Mapa e planta ---
-mapa/mapa	pmoc-overlay/mapa	pmoc:mapa
+mapa/mapa	pmoc-overlay/mapa	cmms:mapa
 mapa/planta-mestre	planta-mestre-cmasm	planta-mestre-cmasm
 # --- BMS / supervisão ---
 bms/aguada-web	DEV_luctronics/luctronics_firmware/aguada-web	aguada-web
 bms/ha-cmasm	DEV_HAOS/HAOS-figate-aguada	ha-cmasm
-bms/paiol-pmoc	pmoc-overlay/paiois	pmoc:paiois
+bms/paiol-pmoc	pmoc-overlay/paiois	cmms:paiois
 bms/paiol-local	cmms-monorepo/cmms.paiol	cmms.paiol
 # --- Produtos IoT ---
 iot/firmware	DEV_luctronics/luctronics_firmware/platformio	aguada-firmware
