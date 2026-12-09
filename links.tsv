@@ -40,4 +40,5 @@ _arquivo/fonoclama-antigo	cmms-monorepo/cmms-fonoclama	cmms.fonoclama
 _arquivo/cftv	cmms-monorepo/cmms-cftv	cmms.cftv
 _arquivo/seguranca-acesso	cmms-monorepo/cmms-seguranca	cmms.seguranca
 _arquivo/frigate	DEV_Frigate	frigate
+# --- Referência (não é módulo; pasta local do lucnote, sem git) ---
 _ref/cmms-ReadOnly-ref	cmms-ReadOnly-ref	-

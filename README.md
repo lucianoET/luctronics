@@ -22,7 +22,7 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 | `_arquivo/predial-antigo` · `fonoclama-antigo` | versões antes do pmoc | cmms.predial · cmms.fonoclama | substituídos pelo pmoc |
 | `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |
 | `_arquivo/cmms-monorepo` · `refrigeracao-svelte` · `xpaiol` · `airq` | monorepo antigo e seus restos | lucianoET/arquivo-cmms | arquivo |
-| `_ref/cmms-ReadOnly-ref` | referência só leitura | — | só no lucnote |
+| `_ref/cmms-ReadOnly-ref` | material de referência, só leitura (não é módulo nem código ativo) | — (sem git) | só no lucnote |
 | `_marca/`, `luctronics-identidade/` | identidade, ícones, tokens (pastas reais) | este repo | — |
 | `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | — |
 

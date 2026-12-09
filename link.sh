@@ -56,8 +56,12 @@ while IFS=$'\t' read -r atalho original repo; do
     printf 'ok     %-30s -> %s\n' "$atalho" "$alvo"; ok=$((ok+1))
   else
     [[ -L $atalho ]] && rm "$atalho"
-    if [[ $repo == - ]]; then motivo="só existe em ~/$original"; else motivo="clone de $repo não encontrado"; fi
-    printf 'falta  %-30s (%s)\n' "$atalho" "$motivo"; falta=$((falta+1))
+    if [[ $repo == - ]]; then
+      # sem repositório (ex.: _ref): pasta local de uma máquina só; não é falta
+      printf 'local  %-30s (só em ~/%s, em outra máquina)\n' "$atalho" "$original"
+    else
+      printf 'falta  %-30s (clone de %s não encontrado)\n' "$atalho" "$repo"; falta=$((falta+1))
+    fi
   fi
 done < links.tsv
 
