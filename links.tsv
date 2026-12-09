@@ -3,7 +3,7 @@
 #
 # --- Plataforma (ativo) ---
 erp	pmoc-overlay	cmms
-# --- Manutenção: módulos vivos dentro do pmoc ---
+# --- Manutenção: módulos vivos dentro do cmms (ex-pmoc) ---
 manutencao/refrigeracao	pmoc-overlay/refrigeracao	cmms:refrigeracao
 manutencao/maquinas	pmoc-overlay/maquinas	cmms:maquinas
 manutencao/transportes	pmoc-overlay/transportes	cmms:transportes
