@@ -5,8 +5,7 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 
 | Pasta | O que é | GitHub | Estado |
 |---|---|---|---|
-| `erp` | plataforma ERP/PMOC inteira | lucianoET/pmoc | **ativo** (produção na Cloudflare) |
-| `core/erp-core` | núcleo FastAPI + SQLite | lucianoET/cmms.erp | **ativo** |
+| `erp` | **plataforma oficial** (ERP/PMOC, todos os módulos) | lucianoET/pmoc | **ativo** (produção na Cloudflare) |
 | `manutencao/{refrigeracao,maquinas,transportes,eletrica,fonoclama,predial,reparos,gestao}` | módulos do pmoc | lucianoET/pmoc (subpastas) | **ativo** |
 | `calibracao/calibracao` | módulo de calibração do pmoc | lucianoET/pmoc:calibracao | **ativo** |
 | `mapa/mapa` · `mapa/planta-mestre` | mapa Leaflet do pmoc · planta vetorial | pmoc:mapa · lucianoET/planta-mestre-cmasm | **ativo** |
@@ -18,6 +17,7 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 | `iot/esphome` | dispositivos ESPHome | lucianoET/esphome-devices | ativo |
 | `compras/licita` | ferramentas de licitação/PNCP | lucianoET/licita | **ativo** |
 | `site` | luctronics.com | lucianoET/luctronics-site | **ativo** |
+| `_arquivo/erp-core` | núcleo FastAPI + SQLite antigo; backlog em `pmoc/docs/backlog-cmms-erp.md` | lucianoET/cmms.erp (**arquivado no GitHub**) | arquivado em 09/12/2026 |
 | `_arquivo/calibracao-siscalib` | SisCalib standalone (496 instrumentos) | lucianoET/cmms.calibracao | parado desde 08/2026 |
 | `_arquivo/predial-antigo` · `fonoclama-antigo` | versões antes do pmoc | cmms.predial · cmms.fonoclama | substituídos pelo pmoc |
 | `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |

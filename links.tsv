@@ -3,7 +3,6 @@
 #
 # --- Plataforma (ativo) ---
 erp	pmoc-overlay	pmoc
-core/erp-core	cmms-monorepo/cmms-erp	cmms.erp
 # --- Manutenção: módulos vivos dentro do pmoc ---
 manutencao/refrigeracao	pmoc-overlay/refrigeracao	pmoc:refrigeracao
 manutencao/maquinas	pmoc-overlay/maquinas	pmoc:maquinas
@@ -30,6 +29,7 @@ compras/licita	licita	licita
 # --- Site ---
 site	DEV_luctronics/luctronics-site	luctronics-site
 # --- Arquivo (parado, só consulta) ---
+_arquivo/erp-core	cmms-monorepo/cmms-erp	cmms.erp
 _arquivo/cmms-monorepo	cmms-monorepo	arquivo-cmms
 _arquivo/refrigeracao-svelte	cmms-monorepo/cmms-refrigeracao	arquivo-cmms:cmms-refrigeracao
 _arquivo/xpaiol	cmms-monorepo/cmms-paiol	arquivo-cmms:cmms-paiol
