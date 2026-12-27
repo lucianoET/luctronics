@@ -1,42 +1,42 @@
 # Atalhos do índice. Gerados por ./link.sh em cada máquina (não ficam no git).
-# atalho	caminho original (relativo ao $HOME, lucnote)	repositório[:subpasta]
+# atalho	caminho no lucnote (relativo ao $HOME)	repositório[:subpasta]
 #
 # --- Plataforma (ativo) ---
-erp	pmoc-overlay	cmms
+erp	Dev/cmms	cmms
 # --- Manutenção: módulos vivos dentro do cmms (ex-pmoc) ---
-manutencao/refrigeracao	pmoc-overlay/refrigeracao	cmms:refrigeracao
-manutencao/maquinas	pmoc-overlay/maquinas	cmms:maquinas
-manutencao/transportes	pmoc-overlay/transportes	cmms:transportes
-manutencao/eletrica	pmoc-overlay/eletrica	cmms:eletrica
-manutencao/fonoclama	pmoc-overlay/fonoclama	cmms:fonoclama
-manutencao/predial	pmoc-overlay/predial	cmms:predial
-manutencao/reparos	pmoc-overlay/reparos	cmms:reparos
-manutencao/gestao	pmoc-overlay/gestao	cmms:gestao
-calibracao/calibracao	pmoc-overlay/calibracao	cmms:calibracao
+manutencao/refrigeracao	Dev/cmms/refrigeracao	cmms:refrigeracao
+manutencao/maquinas	Dev/cmms/maquinas	cmms:maquinas
+manutencao/transportes	Dev/cmms/transportes	cmms:transportes
+manutencao/eletrica	Dev/cmms/eletrica	cmms:eletrica
+manutencao/fonoclama	Dev/cmms/fonoclama	cmms:fonoclama
+manutencao/predial	Dev/cmms/predial	cmms:predial
+manutencao/reparos	Dev/cmms/reparos	cmms:reparos
+manutencao/gestao	Dev/cmms/gestao	cmms:gestao
+calibracao/calibracao	Dev/cmms/calibracao	cmms:calibracao
 # --- Mapa e planta ---
-mapa/mapa	pmoc-overlay/mapa	cmms:mapa
-mapa/planta-mestre	planta-mestre-cmasm	planta-mestre-cmasm
+mapa/mapa	Dev/cmms/mapa	cmms:mapa
+mapa/planta-mestre	Dev/planta-mestre-cmasm	planta-mestre-cmasm
 # --- BMS / supervisão ---
-bms/aguada-web	DEV_luctronics/luctronics_firmware/aguada-web	aguada-web
-bms/ha-cmasm	DEV_HAOS/HAOS-figate-aguada	ha-cmasm
-bms/paiol-pmoc	pmoc-overlay/paiois	cmms:paiois
-bms/paiol-local	cmms-monorepo/cmms.paiol	cmms.paiol
+bms/aguada-web	Dev/aguada-web	aguada-web
+bms/ha-cmasm	Dev/ha-cmasm	ha-cmasm
+bms/paiol-pmoc	Dev/cmms/paiois	cmms:paiois
+bms/paiol-local	Dev/cmms.paiol	cmms.paiol
 # --- Produtos IoT ---
-iot/firmware	DEV_luctronics/luctronics_firmware/platformio	aguada-firmware
-iot/esphome	DEV_luctronics/luctronics_firmware/esphome	esphome-devices
+iot/firmware	Dev/aguada-firmware	aguada-firmware
+iot/esphome	Dev/esphome-devices	esphome-devices
 # --- Compras ---
-compras/licita	licita	licita
+compras/licita	Dev/licita	licita
 # --- Site ---
-site	DEV_luctronics/luctronics-site	luctronics-site
+site	Dev/luctronics-site	luctronics-site
 # --- Arquivo (parado, só consulta) ---
-_arquivo/erp-core	cmms-monorepo/cmms-erp	cmms.erp
-_arquivo/cmms-monorepo	cmms-monorepo	arquivo-cmms
-_arquivo/refrigeracao-svelte	cmms-monorepo/cmms-refrigeracao	arquivo-cmms:cmms-refrigeracao
-_arquivo/xpaiol	cmms-monorepo/cmms-paiol	arquivo-cmms:cmms-paiol
-_arquivo/airq	cmms-monorepo/AirQ	arquivo-cmms:AirQ
-_arquivo/calibracao-siscalib	cmms-monorepo/cmms-calibracao	cmms.calibracao
-_arquivo/predial-antigo	cmms-monorepo/cmms-predial	cmms.predial
-_arquivo/fonoclama-antigo	cmms-monorepo/cmms-fonoclama	cmms.fonoclama
-_arquivo/cftv	cmms-monorepo/cmms-cftv	cmms.cftv
-_arquivo/seguranca-acesso	cmms-monorepo/cmms-seguranca	cmms.seguranca
-_arquivo/frigate	DEV_Frigate	frigate
+_arquivo/erp-core	Dev/_arquivo/cmms-erp	cmms.erp
+_arquivo/cmms-monorepo	Dev/cmms-monorepo	arquivo-cmms
+_arquivo/refrigeracao-svelte	Dev/cmms-monorepo/cmms-refrigeracao	arquivo-cmms:cmms-refrigeracao
+_arquivo/xpaiol	Dev/cmms-monorepo/cmms-paiol	arquivo-cmms:cmms-paiol
+_arquivo/airq	Dev/cmms-monorepo/AirQ	arquivo-cmms:AirQ
+_arquivo/calibracao-siscalib	Dev/cmms-monorepo/cmms-calibracao	cmms.calibracao
+_arquivo/predial-antigo	Dev/cmms-monorepo/cmms-predial	cmms.predial
+_arquivo/fonoclama-antigo	Dev/cmms-monorepo/cmms-fonoclama	cmms.fonoclama
+_arquivo/cftv	Dev/cmms-monorepo/cmms-cftv	cmms.cftv
+_arquivo/seguranca-acesso	Dev/cmms-monorepo/cmms-seguranca	cmms.seguranca
+_arquivo/frigate	Dev/DEV_Frigate	frigate
