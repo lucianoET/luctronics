@@ -42,9 +42,12 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - (noite) Repositórios parados arquivados no GitHub (só leitura; para desfazer: `gh api -X PATCH repos/lucianoET/<repo> -F archived=false`): `cmms.fonoclama`, `cmms.cftv`, `cmms.seguranca`, `frigate`. Nenhum repositório foi apagado.
 - (noite) `cmms`: PR 168 leva `energy/` para `docs/xenergia/`, tira `sentinela/` (a cópia que vale é `esphome-devices/arduino/sentinela`) e atualiza o coletor dos paióis com o que só existia no `cmms.paiol`.
 - (noite) Aguada no Home Assistant: `ha-cmasm/aguada` e o repositório `aguada-ha` têm os mesmos 15 arquivos, byte a byte (o `aguada-ha` tem a mais 18 imagens). `esphome-devices/home_assistant` é outro desenho, de um reservatório só. Proposta, ainda não decidida: `ha-cmasm/aguada` fica como a única.
-- (noite) `aguada-firmware`: o `main` (`d12d38b`, 16/10) é ancestral de `feat/servidor-s3` (`11ae1c4`, 23/12), 46 commits à frente. Falta só avançar o `main`.
 - **lucnote**: as pastas de código foram para `~/Dev` (`~/Dev/cmms`, `~/Dev/cmms-monorepo`, ...). `~/pmoc-overlay` e `~/cmms-monorepo` não existem mais; o `link.sh` acha os clones em `~/Dev` pelo repositório.
 - **lucmac**: será formatada e devolvida (passa a `cmasm.mac`). Todo o código dela está no GitHub; os caminhos `/home/luciano/...` deixam de valer.
+- (noite) O que só existia no lucnote foi para o `arquivo-cmms`: ramos `lucnote/dev-haos-2026-12-27`, `lucnote/dev-frigate-2026-12-27`, `lucnote/docker-config-2026-12-27`, `lucnote/cmms-paiol-wip-2026-12-27` e `lucnote/cmms-refrigeracao-wip-2026-12-27`, sem segredos nem backups grandes. Alterações pendentes em ramos `wip/lucnote-2026-12-27` de `aguada-firmware`, `aguada-web` e `cmms`.
+- (noite) `aguada-firmware`: `main` avançado até `11ae1c4`. `aguada-ha` arquivado no GitHub (igual a `ha-cmasm/aguada`). `LucHome` e `DEV` continuam abertos: têm conteúdo próprio.
+- (noite) lucnote: o que pode ser apagado foi movido para `~/Dev/.delete` (clone antigo `xSeguranca`, `vigilancia-integrada-v1.0.0`, instaladores Camlytics, `dev_IA`). Quem esvazia é o dono.
+- Mapa por frente (versão que vale, cópias, o que falta): https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
 
 Pendências: ver `TODO.md` §6.
 
@@ -56,5 +59,5 @@ Os repositórios da tabela estão em dia com o GitHub (sem commits locais penden
 
 ## Atalhos em cada máquina
 Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
-- Os caminhos da segunda coluna do `links.tsv` são os antigos do lucnote (`~/pmoc-overlay`, `~/cmms-monorepo/…`). Desde 27/12/2026 eles não existem mais: o script acha o clone do mesmo repositório em `~/Dev`. Atalho cujo repositório só existe como subpasta de `~/Dev/cmms-monorepo` fica sem destino até a linha ser corrigida.
+- A segunda coluna do `links.tsv` é o caminho no lucnote, onde tudo fica em `~/Dev` desde 27/12/2026. Em outra máquina, o script procura o clone do mesmo repositório.
 Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo. O script também apaga os atalhos que saíram do `links.tsv` (só symlinks) e regera o `.gitignore`.
