@@ -9,7 +9,7 @@ Até 27/12/2026 esta pasta era um índice de atalhos (symlinks) gerados por `lin
 | cmms | **plataforma oficial** (ex-`pmoc`); `main` publica a demonstração `luctronics.cmms`, `cmasm-estavel` publica `cmasm.cmms`. Os módulos são subpastas: `refrigeracao`, `maquinas`, `transportes`, `eletrica`, `fonoclama`, `predial`, `reparos`, `gestao`, `calibracao`, `mapa`, `paiois`, `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms | `~/Dev/luctronics/cmms` | **ativo** |
 | Planta Mestre | planta vetorial em camadas | lucianoET/planta-mestre-cmasm | `~/Dev/clientes/cmasm/planta-mestre-cmasm` | **ativo** |
 | Aguada | sistema web de telemetria hidráulica (FastAPI + MQTT), produto próprio; o `cmms` cuida da manutenção e do gerenciamento da rede e pode trocar dados com ele | lucianoET/aguada-web | `~/Dev/luctronics/aguada-web` | **ativo** |
-| Firmware de sensores | ESP32 (node, gateway, comunicador); começou no Aguada. Vai para `~/Dev/firmware/firmware-sensores` quando a ponte `aguada-bridge.service`, que roda de dentro da pasta, for parada e reinstalada | lucianoET/aguada-firmware | `~/Dev/aguada-firmware` | **ativo** |
+| Firmware de sensores | ESP32 (node, gateway, comunicador) e a ponte `aguada-bridge.service`, que roda de dentro da pasta; começou no Aguada | lucianoET/aguada-firmware (a renomear para `firmware-sensores`) | `~/Dev/firmware/firmware-sensores` | **ativo** |
 | ESPHome | dispositivos ESPHome e a bancada `arduino/sentinela` | lucianoET/esphome-devices | `~/Dev/firmware/esphome-devices` | ativo |
 | Home Assistant do CMASM | inclui a pasta `aguada` | lucianoET/ha-cmasm | `~/Dev/clientes/cmasm/ha-cmasm` | **ativo** |
 | Home Assistant de casa | | lucianoET/ha-lucshouse | `~/Dev/clientes/casa/ha-lucshouse` | ativo |
@@ -51,7 +51,7 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - (noite) lucnote: o que pode ser apagado foi movido para `~/Dev/.delete` (clone antigo `xSeguranca`, `vigilancia-integrada-v1.0.0`, instaladores Camlytics, `dev_IA`). Quem esvazia é o dono.
 - Mapa por frente (versão que vale, cópias, o que falta): https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
 - (noite) lucnote: `cmms-monorepo`, `cmms.paiol`, `DEV_HAOS` e `DEV_Frigate` foram movidas para `~/Dev/_arquivo`. As duas RuView e os zips dos bots foram para `~/Dev/.delete`. Os atalhos deste índice, o `links.tsv` e o `link.sh` foram retirados; ficou a lista acima.
-- (noite) lucnote: `~/Dev` dividido por área (`luctronics/`, `firmware/`, `bots/`, `games/`, `clientes/`, `_arquivo/`). `aguada-firmware` ainda não foi movido nem renomeado (a ponte do gateway roda de dentro da pasta). O Aguada continua produto próprio, não módulo do `cmms`.
+- (noite) lucnote: `~/Dev` dividido por área (`luctronics/`, `firmware/`, `bots/`, `games/`, `clientes/`, `_arquivo/`). `aguada-firmware` foi para `firmware/firmware-sensores` e a ponte foi reinstalada no caminho novo. O Aguada continua produto próprio, não módulo do `cmms`.
 
 Pendências: ver `TODO.md` §6.
 
