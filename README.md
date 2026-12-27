@@ -1,23 +1,23 @@
 # luctronics: lista dos projetos
 
-Este repositório guarda a **lista dos projetos**, a marca (`_marca/`), a planilha de nomes e os `.md`. O código fica nos repositórios da coluna GitHub. No lucnote, os clones ficam lado a lado em `~/Dev`; o que está parado fica em `~/Dev/_arquivo`.
+Este repositório guarda a **lista dos projetos**, a marca (`_marca/`), a planilha de nomes e os `.md`. O código fica nos repositórios da coluna GitHub. No lucnote, `~/Dev` é dividido por área: `luctronics/` (produtos e empresa; este repositório fica em `luctronics/marca`), `firmware/`, `bots/`, `games/`, `clientes/cmasm/`, `clientes/casa/` e `_arquivo/` (o que está parado).
 
 Até 27/12/2026 esta pasta era um índice de atalhos (symlinks) gerados por `link.sh` a partir de `links.tsv`. Com tudo em `~/Dev` os atalhos só repetiam o que já está à vista, e foram retirados. Os dois arquivos estão no histórico do git.
 
 | Projeto | O que é | GitHub | Pasta no lucnote | Estado |
 |---|---|---|---|---|
-| cmms | **plataforma oficial** (ex-`pmoc`); `main` publica a demonstração `luctronics.cmms`, `cmasm-estavel` publica `cmasm.cmms`. Os módulos são subpastas: `refrigeracao`, `maquinas`, `transportes`, `eletrica`, `fonoclama`, `predial`, `reparos`, `gestao`, `calibracao`, `mapa`, `paiois`, `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms | `~/Dev/cmms` | **ativo** |
-| Planta Mestre | planta vetorial em camadas | lucianoET/planta-mestre-cmasm | `~/Dev/planta-mestre-cmasm` | **ativo** |
-| Aguada, supervisório | FastAPI + MQTT | lucianoET/aguada-web | `~/Dev/aguada-web` | **ativo** |
-| Aguada, firmware | ESP32 (node, gateway, comunicador) | lucianoET/aguada-firmware | `~/Dev/aguada-firmware` | **ativo** |
-| ESPHome | dispositivos ESPHome e a bancada `arduino/sentinela` | lucianoET/esphome-devices | `~/Dev/esphome-devices` | ativo |
-| Home Assistant do CMASM | inclui a pasta `aguada` | lucianoET/ha-cmasm | `~/Dev/ha-cmasm` | **ativo** |
-| Home Assistant de casa | | lucianoET/ha-lucshouse | `~/Dev/ha-lucshouse` | ativo |
-| Licita | ferramentas de licitação/PNCP | lucianoET/licita | `~/Dev/licita` | **ativo** |
-| Site | luctronics.com | lucianoET/luctronics-site | `~/Dev/luctronics-site` | **ativo** |
-| Jogos | Capi e CMASM | lucianoET/capi-rpg · lucianoET/game-cmasm | `~/Dev/capi-rpg` | ativo |
-| Bots | Mochi CYD, HABOT | lucianoET/DEV_BOT | `~/Dev/DEV_BOT` | ativo |
-| Firmware Luctronics | | lucianoET/DEV_luctronics | `~/Dev/DEV_luctronics` | ativo |
+| cmms | **plataforma oficial** (ex-`pmoc`); `main` publica a demonstração `luctronics.cmms`, `cmasm-estavel` publica `cmasm.cmms`. Os módulos são subpastas: `refrigeracao`, `maquinas`, `transportes`, `eletrica`, `fonoclama`, `predial`, `reparos`, `gestao`, `calibracao`, `mapa`, `paiois`, `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms | `~/Dev/luctronics/cmms` | **ativo** |
+| Planta Mestre | planta vetorial em camadas | lucianoET/planta-mestre-cmasm | `~/Dev/clientes/cmasm/planta-mestre-cmasm` | **ativo** |
+| Aguada | sistema web de telemetria hidráulica (FastAPI + MQTT), produto próprio; o `cmms` cuida da manutenção e do gerenciamento da rede e pode trocar dados com ele | lucianoET/aguada-web | `~/Dev/luctronics/aguada-web` | **ativo** |
+| Firmware de sensores | ESP32 (node, gateway, comunicador); começou no Aguada. Vai para `~/Dev/firmware/firmware-sensores` quando a ponte `aguada-bridge.service`, que roda de dentro da pasta, for parada e reinstalada | lucianoET/aguada-firmware | `~/Dev/aguada-firmware` | **ativo** |
+| ESPHome | dispositivos ESPHome e a bancada `arduino/sentinela` | lucianoET/esphome-devices | `~/Dev/firmware/esphome-devices` | ativo |
+| Home Assistant do CMASM | inclui a pasta `aguada` | lucianoET/ha-cmasm | `~/Dev/clientes/cmasm/ha-cmasm` | **ativo** |
+| Home Assistant de casa | | lucianoET/ha-lucshouse | `~/Dev/clientes/casa/ha-lucshouse` | ativo |
+| Licita | ferramentas de licitação/PNCP | lucianoET/licita | `~/Dev/luctronics/licita` | **ativo** |
+| Site | luctronics.com | lucianoET/luctronics-site | `~/Dev/luctronics/site` | **ativo** |
+| Jogos | Capi e CMASM | lucianoET/capi-rpg · lucianoET/game-cmasm | `~/Dev/games/` | ativo |
+| Bots | Mochi CYD, HABOT | lucianoET/DEV_BOT | `~/Dev/bots/DEV_BOT` | ativo |
+| Firmware Luctronics | | lucianoET/DEV_luctronics | `~/Dev/firmware/DEV_luctronics` | ativo |
 | cmms.erp | núcleo FastAPI + SQLite antigo; o que falta portar está em `cmms/docs/backlog-cmms-erp.md` | lucianoET/cmms.erp (arquivado) | `~/Dev/_arquivo/cmms-erp` | arquivado |
 | Paióis, versão anterior | coletor da rede interna; o atual está em `cmms/paiois` | lucianoET/cmms.paiol (arquivado) | `~/Dev/_arquivo/cmms.paiol` | arquivado |
 | Monorepo antigo | `cmms-refrigeracao` (Svelte), `cmms-paiol`, `AirQ`, `cmms-servicos`, `cmms-mapa` e outros | lucianoET/arquivo-cmms | `~/Dev/_arquivo/cmms-monorepo` | arquivo |
@@ -51,6 +51,7 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - (noite) lucnote: o que pode ser apagado foi movido para `~/Dev/.delete` (clone antigo `xSeguranca`, `vigilancia-integrada-v1.0.0`, instaladores Camlytics, `dev_IA`). Quem esvazia é o dono.
 - Mapa por frente (versão que vale, cópias, o que falta): https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
 - (noite) lucnote: `cmms-monorepo`, `cmms.paiol`, `DEV_HAOS` e `DEV_Frigate` foram movidas para `~/Dev/_arquivo`. As duas RuView e os zips dos bots foram para `~/Dev/.delete`. Os atalhos deste índice, o `links.tsv` e o `link.sh` foram retirados; ficou a lista acima.
+- (noite) lucnote: `~/Dev` dividido por área (`luctronics/`, `firmware/`, `bots/`, `games/`, `clientes/`, `_arquivo/`). `aguada-firmware` ainda não foi movido nem renomeado (a ponte do gateway roda de dentro da pasta). O Aguada continua produto próprio, não módulo do `cmms`.
 
 Pendências: ver `TODO.md` §6.
 
