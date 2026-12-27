@@ -39,6 +39,13 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 
 - (tarde) O material de referência do lucnote (`cmms-ReadOnly-ref`: 126 documentos, bancos antigos, `aguada.db`) e pastas avulsas da lucmac (Anet A8, capi-assets, testes) foram para ramos `readonly-ref/…` e `lucmac/…` do `arquivo-cmms`, conferidos por hash, e as pastas locais foram apagadas. O `~/homelab` da lucmac fica: Frigate e Mosquitto rodam dele (configuração no ramo `lucmac/homelab-2026-12-27`).
 
+- (noite) Repositórios parados arquivados no GitHub (só leitura; para desfazer: `gh api -X PATCH repos/lucianoET/<repo> -F archived=false`): `cmms.fonoclama`, `cmms.cftv`, `cmms.seguranca`, `frigate`. Nenhum repositório foi apagado.
+- (noite) `cmms`: PR 168 leva `energy/` para `docs/xenergia/`, tira `sentinela/` (a cópia que vale é `esphome-devices/arduino/sentinela`) e atualiza o coletor dos paióis com o que só existia no `cmms.paiol`.
+- (noite) Aguada no Home Assistant: `ha-cmasm/aguada` e o repositório `aguada-ha` têm os mesmos 15 arquivos, byte a byte (o `aguada-ha` tem a mais 18 imagens). `esphome-devices/home_assistant` é outro desenho, de um reservatório só. Proposta, ainda não decidida: `ha-cmasm/aguada` fica como a única.
+- (noite) `aguada-firmware`: o `main` (`d12d38b`, 16/10) é ancestral de `feat/servidor-s3` (`11ae1c4`, 23/12), 46 commits à frente. Falta só avançar o `main`.
+- **lucnote**: as pastas de código foram para `~/Dev` (`~/Dev/cmms`, `~/Dev/cmms-monorepo`, ...). `~/pmoc-overlay` e `~/cmms-monorepo` não existem mais; o `link.sh` acha os clones em `~/Dev` pelo repositório.
+- **lucmac**: será formatada e devolvida (passa a `cmasm.mac`). Todo o código dela está no GitHub; os caminhos `/home/luciano/...` deixam de valer.
+
 Pendências: ver `TODO.md` §6.
 
 ## Backup ✅ (27/10, conferido em 30/10)
@@ -49,6 +56,5 @@ Os repositórios da tabela estão em dia com o GitHub (sem commits locais penden
 
 ## Atalhos em cada máquina
 Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
-- **lucnote**: usa os caminhos originais (`~/pmoc-overlay`, `~/cmms-monorepo/…`), então tudo fica como antes.
-- **lucmac** (dev/teste CMASM): não tem esses caminhos; o script acha o clone do mesmo repositório em `~/Dev`.
+- Os caminhos da segunda coluna do `links.tsv` são os antigos do lucnote (`~/pmoc-overlay`, `~/cmms-monorepo/…`). Desde 27/12/2026 eles não existem mais: o script acha o clone do mesmo repositório em `~/Dev`. Atalho cujo repositório só existe como subpasta de `~/Dev/cmms-monorepo` fica sem destino até a linha ser corrigida.
 Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo. O script também apaga os atalhos que saíram do `links.tsv` (só symlinks) e regera o `.gitignore`.
