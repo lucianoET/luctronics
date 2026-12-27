@@ -33,14 +33,29 @@ gh pr create --base main --title "Design system Luctronics: tokens, portal ERP, 
 - [ ] Opcional: mover as pastas de verdade para `~/luctronics/…` (hoje são atalhos). Antes, pare o `bridge.py`, que roda de dentro de `iot/firmware`.
 
 - [x] (09/12) Índice reorganizado: módulos vivos apontam para as subpastas do `pmoc`; repositórios parados (`cmms.calibracao`, `cmms.predial`, `cmms.fonoclama`, `cmms.cftv`, `cmms.seguranca`, `frigate`, `arquivo-cmms`) foram para `_arquivo/` no índice e em `~/Dev/_arquivo/` na lucmac. Novos atalhos: `mapa/planta-mestre`, `compras/licita`.
-- [ ] Calibração: o `pmoc/calibracao` tem 38 instrumentos; o SisCalib (`cmms.calibracao`) tinha 496 e a decisão de 10/2026 era instalar localmente. Confirmar qual é o oficial.
+- [x] Calibração (10/12): o oficial é o `/calibracao` do `cmms`, que recebeu os 496 instrumentos. O SisCalib (`cmms.calibracao`) foi descontinuado e está arquivado no GitHub.
 - [ ] No lucnote: rodar `git pull && ./link.sh` aqui e conferir que `~/pmoc-overlay/<módulo>` existe para cada atalho de `manutencao/`.
 
 ## 5. Design system — falta aplicar
-- [ ] **Refrigeração v2.8, Calibração e Mapa** não usam os tokens novos. Isso é decisão registrada nos testes (D-04, D-05, D-01): esses módulos não podem referenciar `shared/`. Se quiser os tokens neles, a decisão precisa mudar primeiro.
+- [x] Calibração (11/12) e Refrigeração (13/12) passaram ao layout padrão da plataforma. O Mapa continua com a pele escura própria (D-01).
 - [ ] Nome definitivo da plataforma: hoje é "ERP". Candidatos: Aty, Arandu, Ordo, Vigil.
 - [ ] Decisões em aberto na planilha: Estoque, Acesso e BMS.
 - [ ] Imprimir os cartões QR: liberado, os redirecionamentos estão no ar.
+
+## 6. Arrumação de 27/12/2026
+Plano: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Etapas 1 a 3 aprovadas (salvar, ramos, índice). Mover e apagar pastas não foi aprovado.
+- [x] `cmms`: 103 ramos remotos mesclados apagados (lista em `~/Dev/ramos-apagados-cmms-2026-12-27.tsv`, lucmac).
+- [x] lucmac: `aguada-firmware` (`7a00a2b`), `aguada-web` (`d175485`) e `luctronics` (`ea59cf4`) salvos em ramos `wip/lucmac-2026-12-27`.
+- [ ] `cmms`: decidir o ramo `explore_new_task` (1 commit de 04/09, rascunho da Onda B de Gestão que o `main` refez de outro jeito): apagar ou guardar.
+- [ ] `cmms.erp`: o ramo `claude/project-thread-5c94a5` tem 19 commits da revisão de 12/2026 fora do `main`. O merge é limpo; exige desarquivar, mesclar e arquivar de novo.
+- [ ] lucnote: enviar `~/cmms-ReadOnly-ref/PMOC` (repositório sem remoto, 8 pendências) como ramo do `arquivo-cmms`; comparar o `cmms-refrigeracao` local com o ramo `refrigeracao-svelte`; conferir se `~/cmms-ReadOnly-ref/aguada` é só cópia do `aguada-web`. Depois disso, arquivar o `arquivo-cmms` no GitHub.
+- [ ] Sem cópia fora da máquina, depende de você:
+  - `~/cmms-backup.key` (lucmac): é a chave que abre os backups do banco. Guardar em gerenciador de senhas e em uma segunda cópia.
+  - `aguada-firmware/firmware/field_terminal/secrets.ini` e a alteração local do `aguada-web/.env` (lucmac): credenciais, não vão para o git.
+  - `~/homelab` (lucmac): a configuração tem menos de 10 KB; o resto é cache que se recria. Decidir repositório privado ou disco externo.
+  - `~/Dev/capi-assets` (145 MB) e `~/Dev/anet-a8-marlin` (50 MB), sem git.
+  - lucnote: `~/cmms-ReadOnly-ref/0_docs md pdf` (126 documentos, parte com dados de pessoas: não vai ao GitHub como está) e `db-backups`.
+- [ ] Descrição deste repositório no GitHub diz "Monorepo for luctronics apps"; o certo é "Índice dos projetos Luctronics (atalhos, marca e nomes)".
 
 ---
 ## Já feito (27/10)
