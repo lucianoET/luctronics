@@ -7,6 +7,7 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 |---|---|---|---|
 | `erp` | **plataforma oficial `cmms`** (ex-`pmoc`; instâncias `cmasm.cmms` e `luctronics.cmms`) | lucianoET/cmms | **ativo** (produção na Cloudflare) |
 | `manutencao/{refrigeracao,maquinas,transportes,eletrica,fonoclama,predial,reparos,gestao}` | módulos do cmms | lucianoET/cmms (subpastas) | **ativo** |
+| (sem atalho) | módulos novos do cmms desde 12/2026: `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms (subpastas) | **ativo**; abrir por `erp/<módulo>` |
 | `calibracao/calibracao` | módulo de calibração do cmms | lucianoET/cmms:calibracao | **ativo** |
 | `mapa/mapa` · `mapa/planta-mestre` | mapa Leaflet do pmoc · planta vetorial | cmms:mapa · lucianoET/planta-mestre-cmasm | **ativo** |
 | `bms/aguada-web` | supervisório Aguada | lucianoET/aguada-web | **ativo** |
@@ -30,6 +31,14 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 A fonte da tabela é o `links.tsv`. Na lucmac, os repositórios parados ficam em `~/Dev/_arquivo/` (o `link.sh` acha os clones lá).
 
 **Pendências: veja `TODO.md`.**
+
+## Arrumação de 27/12/2026
+Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aqui:
+- `cmms`: 103 ramos remotos já mesclados foram apagados. Restam `main`, `cmasm-estavel`, `explore_new_task` (1 commit de rascunho fora do `main`) e os ramos de trabalho em andamento. A lista apagada, com o sha de cada um, está em `~/Dev/ramos-apagados-cmms-2026-12-27.tsv` na lucmac; para restaurar: `git push origin <sha>:refs/heads/<ramo>`.
+- Trabalho que só existia na lucmac foi enviado em ramos `wip/lucmac-2026-12-27` de `aguada-firmware`, `aguada-web` e deste repositório (dois HTML de `_arquivo/`).
+- Nenhuma pasta foi movida ou apagada. Os caminhos de `links.tsv` continuam os de antes.
+
+Ainda sem cópia fora da máquina: ver `TODO.md` §6.
 
 ## Backup ✅ (27/10, conferido em 30/10)
 `lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.
