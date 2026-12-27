@@ -17,12 +17,12 @@ Até 27/12/2026 esta pasta era um índice de atalhos (symlinks) gerados por `lin
 | Site | luctronics.com | lucianoET/luctronics-site | `~/Dev/luctronics/site` | **ativo** |
 | Jogos | Capi e CMASM | lucianoET/capi-rpg · lucianoET/game-cmasm | `~/Dev/games/` | ativo |
 | Bots | Mochi CYD, HABOT | lucianoET/DEV_BOT | `~/Dev/bots/DEV_BOT` | ativo |
-| Firmware Luctronics | | lucianoET/DEV_luctronics | `~/Dev/firmware/DEV_luctronics` | ativo |
 | cmms.erp | núcleo FastAPI + SQLite antigo; o que falta portar está em `cmms/docs/backlog-cmms-erp.md` | lucianoET/cmms.erp (arquivado) | `~/Dev/_arquivo/cmms-erp` | arquivado |
 | Paióis, versão anterior | coletor da rede interna; o atual está em `cmms/paiois` | lucianoET/cmms.paiol (arquivado) | `~/Dev/_arquivo/cmms.paiol` | arquivado |
 | Monorepo antigo | `cmms-refrigeracao` (Svelte), `cmms-paiol`, `AirQ`, `cmms-servicos`, `cmms-mapa` e outros | lucianoET/arquivo-cmms | `~/Dev/_arquivo/cmms-monorepo` | arquivo |
 | SisCalib, predial, fonoclama, CFTV, segurança | versões de antes do cmms | cmms.calibracao · cmms.predial · cmms.fonoclama · cmms.cftv · cmms.seguranca (arquivados) | dentro de `~/Dev/_arquivo/cmms-monorepo` | arquivados |
 | Frigate e câmeras | quatro versões, nenhuma oficial | lucianoET/frigate (arquivado) e ramo `lucnote/dev-frigate-2026-12-27` do `arquivo-cmms` | `~/Dev/_arquivo/DEV_Frigate` | parado |
+| DEV_luctronics | site antigo, `sentinela` e `fonoclama` repetidos (valem `luctronics-site` e `esphome-devices`) e uma configuração antiga do Home Assistant | lucianoET/DEV_luctronics · ramo `lucnote/dev-luctronics-homeassistant-2026-12-27` do `arquivo-cmms` | `~/Dev/_arquivo/DEV_luctronics` | parado |
 | Home Assistant, versões antigas | `haos-master`, `LucHome-main` e dois backups que só existem aí | ramo `lucnote/dev-haos-2026-12-27` do `arquivo-cmms` · lucianoET/LucHome | `~/Dev/_arquivo/DEV_HAOS` | parado |
 | Aguada no HA, cópia | igual a `ha-cmasm/aguada` | lucianoET/aguada-ha (arquivado) | | arquivado |
 | `_marca/luctronics-identidade/` | identidade **v1.0** (logos, ícones, cartões QR, manual, gerador), fonte única da marca | este repo | | |
@@ -52,6 +52,7 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - Mapa por frente (versão que vale, cópias, o que falta): https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
 - (noite) lucnote: `cmms-monorepo`, `cmms.paiol`, `DEV_HAOS` e `DEV_Frigate` foram movidas para `~/Dev/_arquivo`. As duas RuView e os zips dos bots foram para `~/Dev/.delete`. Os atalhos deste índice, o `links.tsv` e o `link.sh` foram retirados; ficou a lista acima.
 - (noite) lucnote: `~/Dev` dividido por área (`luctronics/`, `firmware/`, `bots/`, `games/`, `clientes/`, `_arquivo/`). `aguada-firmware` foi para `firmware/firmware-sensores` e a ponte foi reinstalada no caminho novo. O Aguada continua produto próprio, não módulo do `cmms`.
+- (noite) lucnote: `DEV_luctronics` foi para `~/Dev/_arquivo`. A pasta `homeassistant`, que não estava no git, foi salva no `arquivo-cmms`.
 
 Pendências: ver `TODO.md` §6.
 
