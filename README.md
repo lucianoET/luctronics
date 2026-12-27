@@ -1,33 +1,35 @@
-# ~/luctronics: mapa dos projetos
+# luctronics: lista dos projetos
 
-Esta pasta é um **índice**: cada item é um atalho (symlink) para onde o código já está. Nada foi movido, então nenhum caminho antigo quebrou (VS Code, Claude, o `bridge.py` rodando, os submódulos).
-Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
+Este repositório guarda a **lista dos projetos**, a marca (`_marca/`), a planilha de nomes e os `.md`. O código fica nos repositórios da coluna GitHub. No lucnote, os clones ficam lado a lado em `~/Dev`; o que está parado fica em `~/Dev/_arquivo`.
 
-| Pasta | O que é | GitHub | Estado |
-|---|---|---|---|
-| `erp` | **plataforma oficial `cmms`** (ex-`pmoc`; instâncias `cmasm.cmms` e `luctronics.cmms`) | lucianoET/cmms | **ativo** (produção na Cloudflare) |
-| `manutencao/{refrigeracao,maquinas,transportes,eletrica,fonoclama,predial,reparos,gestao}` | módulos do cmms | lucianoET/cmms (subpastas) | **ativo** |
-| (sem atalho) | módulos novos do cmms desde 12/2026: `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms (subpastas) | **ativo**; abrir por `erp/<módulo>` |
-| `calibracao/calibracao` | módulo de calibração do cmms | lucianoET/cmms:calibracao | **ativo** |
-| `mapa/mapa` · `mapa/planta-mestre` | mapa Leaflet do pmoc · planta vetorial | cmms:mapa · lucianoET/planta-mestre-cmasm | **ativo** |
-| `bms/aguada-web` | supervisório Aguada | lucianoET/aguada-web | **ativo** |
-| `bms/ha-cmasm` | Home Assistant do CMASM | lucianoET/ha-cmasm | **ativo** |
-| `bms/paiol-pmoc` | paióis na nuvem (Supabase) | lucianoET/cmms:paiois | **ativo** — ver TODO §4 |
-| `bms/paiol-local` | paióis na rede interna (coletor + SE-10) | lucianoET/cmms.paiol | **ativo** — ver TODO §4 |
-| `iot/firmware` | firmware ESP32 (node, gateway, comunicador) | lucianoET/aguada-firmware | **ativo** |
-| `iot/esphome` | dispositivos ESPHome | lucianoET/esphome-devices | ativo |
-| `compras/licita` | ferramentas de licitação/PNCP | lucianoET/licita | **ativo** |
-| `site` | luctronics.com | lucianoET/luctronics-site | **ativo** |
-| `_arquivo/erp-core` | núcleo FastAPI + SQLite antigo; backlog em `cmms/docs/backlog-cmms-erp.md` | lucianoET/cmms.erp (**arquivado no GitHub**) | arquivado em 09/12/2026 |
-| `_arquivo/calibracao-siscalib` | SisCalib standalone (496 instrumentos) | lucianoET/cmms.calibracao | parado desde 08/2026 |
-| `_arquivo/predial-antigo` · `fonoclama-antigo` | versões antes do cmms | cmms.predial · cmms.fonoclama | substituídos pelo pmoc |
-| `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |
-| `_arquivo/cmms-monorepo` · `refrigeracao-svelte` · `xpaiol` · `airq` | monorepo antigo e seus restos | lucianoET/arquivo-cmms | arquivo |
-| `_marca/luctronics-identidade/` | identidade **v1.0** (logos, ícones, cartões QR, manual, gerador) — fonte única da marca | este repo | — |
-| `_marca/luctronics-tokens/` | tokens de cor/tipo e fontes — **fonte**; `cmms/shared/luctronics-tokens.css` e `fonts.css` são cópias | este repo | — |
-| `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | — |
+Até 27/12/2026 esta pasta era um índice de atalhos (symlinks) gerados por `link.sh` a partir de `links.tsv`. Com tudo em `~/Dev` os atalhos só repetiam o que já está à vista, e foram retirados. Os dois arquivos estão no histórico do git.
 
-A fonte da tabela é o `links.tsv`. Na lucmac, os repositórios parados ficam em `~/Dev/_arquivo/` (o `link.sh` acha os clones lá).
+| Projeto | O que é | GitHub | Pasta no lucnote | Estado |
+|---|---|---|---|---|
+| cmms | **plataforma oficial** (ex-`pmoc`); `main` publica a demonstração `luctronics.cmms`, `cmasm-estavel` publica `cmasm.cmms`. Os módulos são subpastas: `refrigeracao`, `maquinas`, `transportes`, `eletrica`, `fonoclama`, `predial`, `reparos`, `gestao`, `calibracao`, `mapa`, `paiois`, `almoxarifado`, `hidraulica`, `energia`, `cameras`, `tic`, `solicitacoes`, `equipes`, `bio`, `geral`, `ficha` | lucianoET/cmms | `~/Dev/cmms` | **ativo** |
+| Planta Mestre | planta vetorial em camadas | lucianoET/planta-mestre-cmasm | `~/Dev/planta-mestre-cmasm` | **ativo** |
+| Aguada, supervisório | FastAPI + MQTT | lucianoET/aguada-web | `~/Dev/aguada-web` | **ativo** |
+| Aguada, firmware | ESP32 (node, gateway, comunicador) | lucianoET/aguada-firmware | `~/Dev/aguada-firmware` | **ativo** |
+| ESPHome | dispositivos ESPHome e a bancada `arduino/sentinela` | lucianoET/esphome-devices | `~/Dev/esphome-devices` | ativo |
+| Home Assistant do CMASM | inclui a pasta `aguada` | lucianoET/ha-cmasm | `~/Dev/ha-cmasm` | **ativo** |
+| Home Assistant de casa | | lucianoET/ha-lucshouse | `~/Dev/ha-lucshouse` | ativo |
+| Licita | ferramentas de licitação/PNCP | lucianoET/licita | `~/Dev/licita` | **ativo** |
+| Site | luctronics.com | lucianoET/luctronics-site | `~/Dev/luctronics-site` | **ativo** |
+| Jogos | Capi e CMASM | lucianoET/capi-rpg · lucianoET/game-cmasm | `~/Dev/capi-rpg` | ativo |
+| Bots | Mochi CYD, HABOT | lucianoET/DEV_BOT | `~/Dev/DEV_BOT` | ativo |
+| Firmware Luctronics | | lucianoET/DEV_luctronics | `~/Dev/DEV_luctronics` | ativo |
+| cmms.erp | núcleo FastAPI + SQLite antigo; o que falta portar está em `cmms/docs/backlog-cmms-erp.md` | lucianoET/cmms.erp (arquivado) | `~/Dev/_arquivo/cmms-erp` | arquivado |
+| Paióis, versão anterior | coletor da rede interna; o atual está em `cmms/paiois` | lucianoET/cmms.paiol (arquivado) | `~/Dev/_arquivo/cmms.paiol` | arquivado |
+| Monorepo antigo | `cmms-refrigeracao` (Svelte), `cmms-paiol`, `AirQ`, `cmms-servicos`, `cmms-mapa` e outros | lucianoET/arquivo-cmms | `~/Dev/_arquivo/cmms-monorepo` | arquivo |
+| SisCalib, predial, fonoclama, CFTV, segurança | versões de antes do cmms | cmms.calibracao · cmms.predial · cmms.fonoclama · cmms.cftv · cmms.seguranca (arquivados) | dentro de `~/Dev/_arquivo/cmms-monorepo` | arquivados |
+| Frigate e câmeras | quatro versões, nenhuma oficial | lucianoET/frigate (arquivado) e ramo `lucnote/dev-frigate-2026-12-27` do `arquivo-cmms` | `~/Dev/_arquivo/DEV_Frigate` | parado |
+| Home Assistant, versões antigas | `haos-master`, `LucHome-main` e dois backups que só existem aí | ramo `lucnote/dev-haos-2026-12-27` do `arquivo-cmms` · lucianoET/LucHome | `~/Dev/_arquivo/DEV_HAOS` | parado |
+| Aguada no HA, cópia | igual a `ha-cmasm/aguada` | lucianoET/aguada-ha (arquivado) | | arquivado |
+| `_marca/luctronics-identidade/` | identidade **v1.0** (logos, ícones, cartões QR, manual, gerador), fonte única da marca | este repo | | |
+| `_marca/luctronics-tokens/` | tokens de cor/tipo e fontes, **fonte**; `cmms/shared/luctronics-tokens.css` e `fonts.css` são cópias | este repo | | |
+| `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | | |
+
+Mapa por frente, com cópias e o que falta: https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
 
 **Pendências: veja `TODO.md`.**
 
@@ -48,6 +50,7 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - (noite) `aguada-firmware`: `main` avançado até `11ae1c4`. `aguada-ha` arquivado no GitHub (igual a `ha-cmasm/aguada`). `LucHome` e `DEV` continuam abertos: têm conteúdo próprio.
 - (noite) lucnote: o que pode ser apagado foi movido para `~/Dev/.delete` (clone antigo `xSeguranca`, `vigilancia-integrada-v1.0.0`, instaladores Camlytics, `dev_IA`). Quem esvazia é o dono.
 - Mapa por frente (versão que vale, cópias, o que falta): https://claude.ai/artifact/FPgnLQs5BCigMp8yUYTRo3
+- (noite) lucnote: `cmms-monorepo`, `cmms.paiol`, `DEV_HAOS` e `DEV_Frigate` foram movidas para `~/Dev/_arquivo`. As duas RuView e os zips dos bots foram para `~/Dev/.delete`. Os atalhos deste índice, o `links.tsv` e o `link.sh` foram retirados; ficou a lista acima.
 
 Pendências: ver `TODO.md` §6.
 
@@ -55,9 +58,5 @@ Pendências: ver `TODO.md` §6.
 `lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.
 Os repositórios da tabela estão em dia com o GitHub (sem commits locais pendentes).
 
-> Este repositório guarda só o índice, `_marca/`, a planilha e os `.md`. A identidade v0.1 (antiga pasta `luctronics-identidade/` na raiz) foi removida em 09/12/2026; está no histórico do git. O código fica nos repositórios da coluna GitHub.
+> Este repositório guarda só a lista, `_marca/`, a planilha e os `.md`. A identidade v0.1 (antiga pasta `luctronics-identidade/` na raiz) foi removida em 09/12/2026; está no histórico do git. O código fica nos repositórios da coluna GitHub.
 
-## Atalhos em cada máquina
-Os atalhos não ficam no git (estão no `.gitignore`): cada máquina gera os seus com `./link.sh`, a partir de `links.tsv`. Rode depois de clonar ou de um `git pull`.
-- A segunda coluna do `links.tsv` é o caminho no lucnote, onde tudo fica em `~/Dev` desde 27/12/2026. Em outra máquina, o script procura o clone do mesmo repositório.
-Para um atalho novo, acrescente uma linha em `links.tsv` e rode `./link.sh` de novo. O script também apaga os atalhos que saíram do `links.tsv` (só symlinks) e regera o `.gitignore`.
