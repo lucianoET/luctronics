@@ -23,7 +23,6 @@ Para desfazer: `rm -r ~/luctronics`. Isso apaga só os atalhos.
 | `_arquivo/predial-antigo` · `fonoclama-antigo` | versões antes do cmms | cmms.predial · cmms.fonoclama | substituídos pelo pmoc |
 | `_arquivo/cftv` · `seguranca-acesso` · `frigate` | CFTV, controle de acesso, Frigate | cmms.cftv · cmms.seguranca · frigate | parados |
 | `_arquivo/cmms-monorepo` · `refrigeracao-svelte` · `xpaiol` · `airq` | monorepo antigo e seus restos | lucianoET/arquivo-cmms | arquivo |
-| `_ref/cmms-ReadOnly-ref` | material de referência, só leitura (não é módulo nem código ativo) | — (sem git) | só no lucnote |
 | `_marca/luctronics-identidade/` | identidade **v1.0** (logos, ícones, cartões QR, manual, gerador) — fonte única da marca | este repo | — |
 | `_marca/luctronics-tokens/` | tokens de cor/tipo e fontes — **fonte**; `cmms/shared/luctronics-tokens.css` e `fonts.css` são cópias | este repo | — |
 | `luctronics-arvore-de-nomes.xlsx` | árvore de nomes | este repo | — |
@@ -38,7 +37,9 @@ Plano completo: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Feito até aq
 - Trabalho que só existia na lucmac foi enviado em ramos `wip/lucmac-2026-12-27` de `aguada-firmware`, `aguada-web` e deste repositório (dois HTML de `_arquivo/`).
 - Nenhuma pasta foi movida ou apagada. Os caminhos de `links.tsv` continuam os de antes.
 
-Ainda sem cópia fora da máquina: ver `TODO.md` §6.
+- (tarde) O material de referência do lucnote (`cmms-ReadOnly-ref`: 126 documentos, bancos antigos, `aguada.db`) e pastas avulsas da lucmac (Anet A8, capi-assets, testes) foram para ramos `readonly-ref/…` e `lucmac/…` do `arquivo-cmms`, conferidos por hash, e as pastas locais foram apagadas. O `~/homelab` da lucmac fica: Frigate e Mosquitto rodam dele (configuração no ramo `lucmac/homelab-2026-12-27`).
+
+Pendências: ver `TODO.md` §6.
 
 ## Backup ✅ (27/10, conferido em 30/10)
 `lucianoET/arquivo-cmms` (privado) tem os branches `monorepo-raiz` = `wip-2026-10-27` (inclui os 1184 arquivos que não estavam commitados), `refrigeracao-svelte` e `xpaiol`. Não precisa rodar de novo.

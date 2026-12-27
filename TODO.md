@@ -48,13 +48,13 @@ Plano: https://claude.ai/artifact/5ev2yXMbcspVGP9KMS3QEh. Etapas 1 a 3 aprovadas
 - [x] lucmac: `aguada-firmware` (`7a00a2b`), `aguada-web` (`d175485`) e `luctronics` (`ea59cf4`) salvos em ramos `wip/lucmac-2026-12-27`.
 - [ ] `cmms`: decidir o ramo `explore_new_task` (1 commit de 04/09, rascunho da Onda B de Gestão que o `main` refez de outro jeito): apagar ou guardar.
 - [ ] `cmms.erp`: o ramo `claude/project-thread-5c94a5` tem 19 commits da revisão de 12/2026 fora do `main`. O merge é limpo; exige desarquivar, mesclar e arquivar de novo.
-- [ ] lucnote: enviar `~/cmms-ReadOnly-ref/PMOC` (repositório sem remoto, 8 pendências) como ramo do `arquivo-cmms`; comparar o `cmms-refrigeracao` local com o ramo `refrigeracao-svelte`; conferir se `~/cmms-ReadOnly-ref/aguada` é só cópia do `aguada-web`. Depois disso, arquivar o `arquivo-cmms` no GitHub.
-- [ ] Sem cópia fora da máquina, depende de você:
-  - `~/cmms-backup.key` (lucmac): é a chave que abre os backups do banco. Guardar em gerenciador de senhas e em uma segunda cópia.
-  - `aguada-firmware/firmware/field_terminal/secrets.ini` e a alteração local do `aguada-web/.env` (lucmac): credenciais, não vão para o git.
-  - `~/homelab` (lucmac): a configuração tem menos de 10 KB; o resto é cache que se recria. Decidir repositório privado ou disco externo.
-  - `~/Dev/capi-assets` (145 MB) e `~/Dev/anet-a8-marlin` (50 MB), sem git.
-  - lucnote: `~/cmms-ReadOnly-ref/0_docs md pdf` (126 documentos, parte com dados de pessoas: não vai ao GitHub como está) e `db-backups`.
+- [x] lucnote: `cmms-ReadOnly-ref` inteiro enviado ao `arquivo-cmms` (ramos `pmoc-readonly-ref`, `pmoc-readonly-ref-wip` e `readonly-ref/lucnote-2026-12-27`) e a pasta apagada. O `.env` da cópia antiga do Aguada ficou em `~/aguada.env.de-cmms-ReadOnly-ref-2026-12-27`.
+- [x] lucmac: Anet A8, capi-assets, nano-oled-test e capturas do Yeti enviados a ramos `lucmac/…` do `arquivo-cmms` e apagados.
+- [ ] `arquivo-cmms` continua aberto (não arquivado) enquanto recebe material antigo. Arquivar quando não houver mais nada a guardar.
+- [ ] `~/cmms-backup.key` (lucmac): chave que abre os backups do banco. Manter uma segunda cópia fora da máquina.
+- [ ] `~/homelab` (lucmac): em uso pelo Frigate e pelo Mosquitto. `secrets.yaml`, `.jwt_secret` e o estado do Home Assistant não têm cópia.
+- [ ] `aguada-firmware/firmware/field_terminal/secrets.ini` e a alteração local do `aguada-web/.env` (lucmac): credenciais, só nessa máquina.
+- [ ] Os fontes antigos de firmware no ramo `readonly-ref/lucnote-2026-12-27` trazem senha de Wi-Fi no código: trocar a senha se ainda estiver em uso.
 - [ ] Descrição deste repositório no GitHub diz "Monorepo for luctronics apps"; o certo é "Índice dos projetos Luctronics (atalhos, marca e nomes)".
 
 ---
