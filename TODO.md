@@ -34,7 +34,6 @@ gh pr create --base main --title "Design system Luctronics: tokens, portal ERP, 
 
 - [x] (09/12) Índice reorganizado: módulos vivos apontam para as subpastas do `pmoc`; repositórios parados (`cmms.calibracao`, `cmms.predial`, `cmms.fonoclama`, `cmms.cftv`, `cmms.seguranca`, `frigate`, `arquivo-cmms`) foram para `_arquivo/` no índice e em `~/Dev/_arquivo/` na lucmac. Novos atalhos: `mapa/planta-mestre`, `compras/licita`.
 - [x] Calibração (10/12): o oficial é o `/calibracao` do `cmms`, que recebeu os 496 instrumentos. O SisCalib (`cmms.calibracao`) foi descontinuado e está arquivado no GitHub.
-- [ ] No lucnote: rodar `git pull && ./link.sh` aqui e conferir que `~/pmoc-overlay/<módulo>` existe para cada atalho de `manutencao/`.
 
 ## 5. Design system — falta aplicar
 - [x] Calibração (11/12) e Refrigeração (13/12) passaram ao layout padrão da plataforma. O Mapa continua com a pele escura própria (D-01).
